@@ -1,0 +1,8 @@
+{
+  "id": "python-064-movie-library",
+  "title": "Picture House",
+  "behavior_tests_passed": true,
+  "browser_tested": false,
+  "source_folder": "projects/python-064-movie-library",
+  "course_complete": false
+}

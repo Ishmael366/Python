@@ -1,0 +1,8 @@
+{
+  "id": "python-063-bookshelf",
+  "title": "My Bookshelf",
+  "behavior_tests_passed": true,
+  "browser_tested": false,
+  "source_folder": "projects/python-063-bookshelf",
+  "course_complete": false
+}

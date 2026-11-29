@@ -1,0 +1,10 @@
+{
+  "day": 17,
+  "title": "Quiz Game",
+  "tests_passed": true,
+  "editor_or_external_service_tested": false,
+  "cli_smoke_passed": true,
+  "id": "python-017-quiz-game",
+  "source_folder": "projects/python-017-quiz-game",
+  "course_complete": false
+}

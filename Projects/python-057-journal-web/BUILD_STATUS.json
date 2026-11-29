@@ -1,0 +1,9 @@
+{
+  "id": "python-057-journal-web",
+  "title": "Open Journal",
+  "behavior_tests_passed": true,
+  "browser_tested": false,
+  "external_services_tested": false,
+  "source_folder": "projects/python-057-journal-web",
+  "course_complete": false
+}

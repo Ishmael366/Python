@@ -1,0 +1,10 @@
+{
+  "day": 1,
+  "title": "Band Name Generator",
+  "tests_passed": true,
+  "editor_or_external_service_tested": false,
+  "cli_smoke_passed": true,
+  "id": "python-001-band-name",
+  "source_folder": "projects/python-001-band-name",
+  "course_complete": false
+}

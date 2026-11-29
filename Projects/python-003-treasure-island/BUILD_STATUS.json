@@ -1,0 +1,10 @@
+{
+  "day": 3,
+  "title": "Treasure Island",
+  "tests_passed": true,
+  "editor_or_external_service_tested": false,
+  "cli_smoke_passed": true,
+  "id": "python-003-treasure-island",
+  "source_folder": "projects/python-003-treasure-island",
+  "course_complete": false
+}

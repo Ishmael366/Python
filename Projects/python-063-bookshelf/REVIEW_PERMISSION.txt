@@ -1,0 +1,1 @@
+You may download and run the independently authored code locally for learning, review and testing. Third-party runtimes, data and services retain their licenses and terms.

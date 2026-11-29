@@ -1,0 +1,9 @@
+{
+  "id": "python-045-story-parser",
+  "title": "Story Shelf",
+  "behavior_tests_passed": true,
+  "browser_tested": false,
+  "external_services_tested": false,
+  "source_folder": "projects/python-045-story-parser",
+  "course_complete": false
+}

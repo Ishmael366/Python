@@ -1,0 +1,10 @@
+{
+  "day": 4,
+  "title": "Rock Paper Scissors",
+  "tests_passed": true,
+  "editor_or_external_service_tested": false,
+  "cli_smoke_passed": true,
+  "id": "python-004-rock-paper-scissors",
+  "source_folder": "projects/python-004-rock-paper-scissors",
+  "course_complete": false
+}

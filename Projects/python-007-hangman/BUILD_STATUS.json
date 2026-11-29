@@ -1,0 +1,10 @@
+{
+  "day": 7,
+  "title": "Hangman",
+  "tests_passed": true,
+  "editor_or_external_service_tested": false,
+  "cli_smoke_passed": true,
+  "id": "python-007-hangman",
+  "source_folder": "projects/python-007-hangman",
+  "course_complete": false
+}

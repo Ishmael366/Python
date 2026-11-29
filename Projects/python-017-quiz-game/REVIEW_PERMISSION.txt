@@ -1,0 +1,1 @@
+You may download and run the independently authored project code locally for review, learning and testing. Third-party runtimes, API data and services retain their own licenses and terms. See the README for dependencies and validation limits.

@@ -1,0 +1,8 @@
+{
+  "id": "python-098-duplicate-audit",
+  "title": "Duplicate Audit",
+  "model_tests_passed": true,
+  "gui_visually_tested": false,
+  "source_folder": "projects/python-098-duplicate-audit",
+  "course_complete": false
+}

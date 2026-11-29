@@ -1,0 +1,10 @@
+{
+  "day": 9,
+  "title": "Secret Auction",
+  "tests_passed": true,
+  "editor_or_external_service_tested": false,
+  "cli_smoke_passed": true,
+  "id": "python-009-secret-auction",
+  "source_folder": "projects/python-009-secret-auction",
+  "course_complete": false
+}

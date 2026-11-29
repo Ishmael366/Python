@@ -1,0 +1,424 @@
+[
+  {
+    "day": 1,
+    "title": "Band Name Generator",
+    "tests_passed": true,
+    "editor_or_external_service_tested": false,
+    "cli_smoke_passed": true,
+    "id": "python-001-band-name",
+    "source_folder": "projects/python-001-band-name",
+    "course_complete": false
+  },
+  {
+    "day": 2,
+    "title": "Tip Calculator",
+    "tests_passed": true,
+    "editor_or_external_service_tested": false,
+    "cli_smoke_passed": true,
+    "id": "python-002-tip-splitter",
+    "source_folder": "projects/python-002-tip-splitter",
+    "course_complete": false
+  },
+  {
+    "day": 3,
+    "title": "Treasure Island",
+    "tests_passed": true,
+    "editor_or_external_service_tested": false,
+    "cli_smoke_passed": true,
+    "id": "python-003-treasure-island",
+    "source_folder": "projects/python-003-treasure-island",
+    "course_complete": false
+  },
+  {
+    "day": 4,
+    "title": "Rock Paper Scissors",
+    "tests_passed": true,
+    "editor_or_external_service_tested": false,
+    "cli_smoke_passed": true,
+    "id": "python-004-rock-paper-scissors",
+    "source_folder": "projects/python-004-rock-paper-scissors",
+    "course_complete": false
+  },
+  {
+    "day": 5,
+    "title": "Password Generator",
+    "tests_passed": true,
+    "editor_or_external_service_tested": false,
+    "cli_smoke_passed": true,
+    "id": "python-005-password-generator",
+    "source_folder": "projects/python-005-password-generator",
+    "course_complete": false
+  },
+  {
+    "day": 6,
+    "title": "Maze Navigator",
+    "tests_passed": true,
+    "editor_or_external_service_tested": false,
+    "cli_smoke_passed": true,
+    "id": "python-006-maze-navigator",
+    "source_folder": "projects/python-006-maze-navigator",
+    "course_complete": false
+  },
+  {
+    "day": 7,
+    "title": "Hangman",
+    "tests_passed": true,
+    "editor_or_external_service_tested": false,
+    "cli_smoke_passed": true,
+    "id": "python-007-hangman",
+    "source_folder": "projects/python-007-hangman",
+    "course_complete": false
+  },
+  {
+    "day": 8,
+    "title": "Caesar Cipher",
+    "tests_passed": true,
+    "editor_or_external_service_tested": false,
+    "cli_smoke_passed": true,
+    "id": "python-008-caesar-cipher",
+    "source_folder": "projects/python-008-caesar-cipher",
+    "course_complete": false
+  },
+  {
+    "day": 9,
+    "title": "Secret Auction",
+    "tests_passed": true,
+    "editor_or_external_service_tested": false,
+    "cli_smoke_passed": true,
+    "id": "python-009-secret-auction",
+    "source_folder": "projects/python-009-secret-auction",
+    "course_complete": false
+  },
+  {
+    "day": 10,
+    "title": "Calculator",
+    "tests_passed": true,
+    "editor_or_external_service_tested": false,
+    "cli_smoke_passed": true,
+    "id": "python-010-calculator",
+    "source_folder": "projects/python-010-calculator",
+    "course_complete": false
+  },
+  {
+    "day": 11,
+    "title": "Blackjack",
+    "tests_passed": true,
+    "editor_or_external_service_tested": false,
+    "cli_smoke_passed": true,
+    "id": "python-011-blackjack",
+    "source_folder": "projects/python-011-blackjack",
+    "course_complete": false
+  },
+  {
+    "day": 12,
+    "title": "Number Guessing",
+    "tests_passed": true,
+    "editor_or_external_service_tested": false,
+    "cli_smoke_passed": true,
+    "id": "python-012-number-guessing",
+    "source_folder": "projects/python-012-number-guessing",
+    "course_complete": false
+  },
+  {
+    "day": 14,
+    "title": "Higher Lower",
+    "tests_passed": true,
+    "editor_or_external_service_tested": false,
+    "cli_smoke_passed": true,
+    "id": "python-014-higher-lower",
+    "source_folder": "projects/python-014-higher-lower",
+    "course_complete": false
+  },
+  {
+    "day": 15,
+    "title": "Coffee Machine",
+    "tests_passed": true,
+    "editor_or_external_service_tested": false,
+    "cli_smoke_passed": true,
+    "id": "python-015-coffee-machine",
+    "source_folder": "projects/python-015-coffee-machine",
+    "course_complete": false
+  },
+  {
+    "day": 16,
+    "title": "Coffee Machine OOP",
+    "tests_passed": true,
+    "editor_or_external_service_tested": false,
+    "cli_smoke_passed": true,
+    "id": "python-016-coffee-machine-oop",
+    "source_folder": "projects/python-016-coffee-machine-oop",
+    "course_complete": false
+  },
+  {
+    "day": 17,
+    "title": "Quiz Game",
+    "tests_passed": true,
+    "editor_or_external_service_tested": false,
+    "cli_smoke_passed": true,
+    "id": "python-017-quiz-game",
+    "source_folder": "projects/python-017-quiz-game",
+    "course_complete": false
+  },
+  {
+    "day": 18,
+    "title": "Dot Field",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "id": "python-018-dot-field",
+    "source_folder": "projects/python-018-dot-field",
+    "course_complete": false
+  },
+  {
+    "day": 19,
+    "title": "Turtle Race",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "id": "python-019-turtle-race",
+    "source_folder": "projects/python-019-turtle-race",
+    "course_complete": false
+  },
+  {
+    "day": 19,
+    "title": "Sketch Pad",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "id": "python-019-sketch-pad",
+    "source_folder": "projects/python-019-sketch-pad",
+    "course_complete": false
+  },
+  {
+    "day": 20,
+    "title": "Snake",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "id": "python-020-snake",
+    "source_folder": "projects/python-020-snake",
+    "course_complete": false
+  },
+  {
+    "day": 22,
+    "title": "Pong",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "id": "python-022-pong",
+    "source_folder": "projects/python-022-pong",
+    "course_complete": false
+  },
+  {
+    "day": 23,
+    "title": "Turtle Crossing",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "id": "python-023-turtle-crossing",
+    "source_folder": "projects/python-023-turtle-crossing",
+    "course_complete": false
+  },
+  {
+    "day": 24,
+    "title": "Mail Merge",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "id": "python-024-mail-merge",
+    "source_folder": "projects/python-024-mail-merge",
+    "course_complete": false
+  },
+  {
+    "day": 26,
+    "title": "Phonetic Alphabet",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "id": "python-026-phonetic-alphabet",
+    "source_folder": "projects/python-026-phonetic-alphabet",
+    "course_complete": false
+  },
+  {
+    "day": 27,
+    "title": "Distance Converter",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "id": "python-027-distance-converter",
+    "source_folder": "projects/python-027-distance-converter",
+    "course_complete": false
+  },
+  {
+    "day": 28,
+    "title": "Focus Timer",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "id": "python-028-focus-timer",
+    "source_folder": "projects/python-028-focus-timer",
+    "course_complete": false
+  },
+  {
+    "id": "python-029-password-notebook",
+    "title": "Password Notebook",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "projects/python-029-password-notebook",
+    "course_complete": false
+  },
+  {
+    "id": "python-031-flashcards",
+    "title": "Word Window",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "projects/python-031-flashcards",
+    "course_complete": false
+  },
+  {
+    "id": "python-034-quiz-window",
+    "title": "True or False",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "projects/python-034-quiz-window",
+    "course_complete": false
+  },
+  {
+    "id": "python-082-morse-code",
+    "title": "Morse Code",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "projects/python-082-morse-code",
+    "course_complete": false
+  },
+  {
+    "id": "python-084-tic-tac-toe",
+    "title": "Tic Tac Toe",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "projects/python-084-tic-tac-toe",
+    "course_complete": false
+  },
+  {
+    "id": "python-085-image-watermark",
+    "title": "Image Signature",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "projects/python-085-image-watermark",
+    "course_complete": false
+  },
+  {
+    "id": "python-086-typing-speed",
+    "title": "Type Sprint",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "projects/python-086-typing-speed",
+    "course_complete": false
+  },
+  {
+    "id": "python-092-image-palette",
+    "title": "Colour Pocket",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "projects/python-092-image-palette",
+    "course_complete": false
+  },
+  {
+    "id": "python-098-duplicate-audit",
+    "title": "Duplicate Audit",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "projects/python-098-duplicate-audit",
+    "course_complete": false
+  },
+  {
+    "id": "python-033-iss-observer",
+    "title": "Station Watch",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "projects/python-033-iss-observer",
+    "course_complete": false
+  },
+  {
+    "id": "python-087-breakout",
+    "title": "Brick Breaker",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "projects/python-087-breakout",
+    "course_complete": false
+  },
+  {
+    "id": "python-095-space-invaders",
+    "title": "Star Patrol",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "projects/python-095-space-invaders",
+    "course_complete": false
+  },
+  {
+    "id": "python-090-disappearing-writer",
+    "title": "Keep Writing",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "projects/python-090-disappearing-writer",
+    "course_complete": false
+  },
+  {
+    "id": "python-032-birthday-planner",
+    "title": "Birthday Post",
+    "behavior_tests_passed": true,
+    "browser_tested": false,
+    "external_services_tested": false,
+    "source_folder": "projects/python-032-birthday-planner",
+    "course_complete": false
+  },
+  {
+    "id": "python-045-story-parser",
+    "title": "Story Shelf",
+    "behavior_tests_passed": true,
+    "browser_tested": false,
+    "external_services_tested": false,
+    "source_folder": "projects/python-045-story-parser",
+    "course_complete": false
+  },
+  {
+    "id": "python-055-number-web",
+    "title": "Guesswork",
+    "behavior_tests_passed": true,
+    "browser_tested": false,
+    "external_services_tested": false,
+    "source_folder": "projects/python-055-number-web",
+    "course_complete": false
+  },
+  {
+    "id": "python-057-journal-web",
+    "title": "Open Journal",
+    "behavior_tests_passed": true,
+    "browser_tested": false,
+    "external_services_tested": false,
+    "source_folder": "projects/python-057-journal-web",
+    "course_complete": false
+  },
+  {
+    "id": "python-062-cafe-directory",
+    "title": "Cafe Compass",
+    "behavior_tests_passed": true,
+    "browser_tested": false,
+    "source_folder": "projects/python-062-cafe-directory",
+    "course_complete": false
+  },
+  {
+    "id": "python-063-bookshelf",
+    "title": "My Bookshelf",
+    "behavior_tests_passed": true,
+    "browser_tested": false,
+    "source_folder": "projects/python-063-bookshelf",
+    "course_complete": false
+  },
+  {
+    "id": "python-064-movie-library",
+    "title": "Picture House",
+    "behavior_tests_passed": true,
+    "browser_tested": false,
+    "source_folder": "projects/python-064-movie-library",
+    "course_complete": false
+  },
+  {
+    "id": "python-089-task-board",
+    "title": "Next Step",
+    "behavior_tests_passed": true,
+    "browser_tested": false,
+    "source_folder": "projects/python-089-task-board",
+    "course_complete": false
+  }
+]

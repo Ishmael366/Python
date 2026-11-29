@@ -1,0 +1,9 @@
+{
+  "day": 24,
+  "title": "Mail Merge",
+  "model_tests_passed": true,
+  "gui_visually_tested": false,
+  "id": "python-024-mail-merge",
+  "source_folder": "projects/python-024-mail-merge",
+  "course_complete": false
+}

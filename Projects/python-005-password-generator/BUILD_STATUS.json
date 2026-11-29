@@ -1,0 +1,10 @@
+{
+  "day": 5,
+  "title": "Password Generator",
+  "tests_passed": true,
+  "editor_or_external_service_tested": false,
+  "cli_smoke_passed": true,
+  "id": "python-005-password-generator",
+  "source_folder": "projects/python-005-password-generator",
+  "course_complete": false
+}

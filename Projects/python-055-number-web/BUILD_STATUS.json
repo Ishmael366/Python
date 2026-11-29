@@ -1,0 +1,9 @@
+{
+  "id": "python-055-number-web",
+  "title": "Guesswork",
+  "behavior_tests_passed": true,
+  "browser_tested": false,
+  "external_services_tested": false,
+  "source_folder": "projects/python-055-number-web",
+  "course_complete": false
+}

@@ -1,0 +1,10 @@
+{
+  "day": 8,
+  "title": "Caesar Cipher",
+  "tests_passed": true,
+  "editor_or_external_service_tested": false,
+  "cli_smoke_passed": true,
+  "id": "python-008-caesar-cipher",
+  "source_folder": "projects/python-008-caesar-cipher",
+  "course_complete": false
+}

@@ -1,0 +1,10 @@
+{
+  "day": 11,
+  "title": "Blackjack",
+  "tests_passed": true,
+  "editor_or_external_service_tested": false,
+  "cli_smoke_passed": true,
+  "id": "python-011-blackjack",
+  "source_folder": "projects/python-011-blackjack",
+  "course_complete": false
+}

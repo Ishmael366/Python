@@ -1,0 +1,5 @@
+Dear {{name}},
+
+You are invited to a summer gathering.
+
+See you soon!

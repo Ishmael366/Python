@@ -1,0 +1,9 @@
+{
+  "day": 22,
+  "title": "Pong",
+  "model_tests_passed": true,
+  "gui_visually_tested": false,
+  "id": "python-022-pong",
+  "source_folder": "projects/python-022-pong",
+  "course_complete": false
+}

@@ -1,0 +1,10 @@
+{
+  "day": 15,
+  "title": "Coffee Machine",
+  "tests_passed": true,
+  "editor_or_external_service_tested": false,
+  "cli_smoke_passed": true,
+  "id": "python-015-coffee-machine",
+  "source_folder": "projects/python-015-coffee-machine",
+  "course_complete": false
+}

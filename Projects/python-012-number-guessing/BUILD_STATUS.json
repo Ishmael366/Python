@@ -1,0 +1,10 @@
+{
+  "day": 12,
+  "title": "Number Guessing",
+  "tests_passed": true,
+  "editor_or_external_service_tested": false,
+  "cli_smoke_passed": true,
+  "id": "python-012-number-guessing",
+  "source_folder": "projects/python-012-number-guessing",
+  "course_complete": false
+}
