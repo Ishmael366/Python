@@ -8,7 +8,7 @@ def plan(driver,base='https://appbrewery.github.io/gym/',book=False,waitlist=Fal
  from selenium.webdriver.support import expected_conditions as EC
  from selenium.common.exceptions import TimeoutException,StaleElementReferenceException
  if urlparse(base).hostname not in {'appbrewery.github.io','127.0.0.1','localhost'}:raise ValueError('This program targets the course practice gym, not real appointments')
- base=base.rstrip('/')+'/';wait=WebDriverWait(driver,30);driver.get(base+'schedule/');wait.until(lambda d:d.find_elements(By.ID,'schedule-page') or d.find_elements(By.ID,'email-input'))
+ base=base.rstrip('/')+'/';wait=WebDriverWait(driver,30);driver.get(base);wait.until(EC.presence_of_element_located((By.ID,'home-page')));wait.until(lambda d:'Ready' in d.find_element(By.ID,'database-status-text').text);driver.get(base+'schedule/');wait.until(lambda d:d.find_elements(By.ID,'schedule-page') or d.find_elements(By.ID,'email-input'))
  if driver.find_elements(By.ID,'email-input'):
   driver.find_element(By.ID,'email-input').send_keys(email or os.environ.get('GYM_EMAIL','student@test.com'));driver.find_element(By.ID,'password-input').send_keys(password or os.environ.get('GYM_PASSWORD','password123'));driver.find_element(By.ID,'submit-button').click()
  wait.until(EC.presence_of_element_located((By.ID,'schedule-page')));wait.until(lambda d:d.find_element(By.ID,'schedule-page').get_attribute('data-loading')=='false')
