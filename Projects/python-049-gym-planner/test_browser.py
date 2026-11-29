@@ -7,6 +7,6 @@ class BrowserBehavior(unittest.TestCase):
   driver=browser()
   try:
    before=plan(driver);self.assertTrue(before['read_only']);self.assertGreater(len(before['candidates']),0)
-   booked=plan(driver,book=True,waitlist=True);self.assertEqual(booked['failed'],0);self.assertTrue(booked['verification_passed'])
+   booked=plan(driver,book=True,waitlist=True);self.assertEqual(booked['failed'],0,booked);self.assertTrue(booked['verification_passed'])
    repeated=plan(driver,book=True,waitlist=True);self.assertEqual(repeated['booked'],0);self.assertEqual(repeated['waitlisted'],0)
   finally:driver.quit()

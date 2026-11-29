@@ -6,7 +6,7 @@ def plan(driver,base='https://appbrewery.github.io/gym/',book=False,waitlist=Fal
  from selenium.webdriver.common.by import By
  from selenium.webdriver.support.ui import WebDriverWait
  from selenium.webdriver.support import expected_conditions as EC
- from selenium.common.exceptions import TimeoutException,StaleElementReferenceException
+ from selenium.common.exceptions import TimeoutException,StaleElementReferenceException,NoSuchElementException
  if urlparse(base).hostname not in {'appbrewery.github.io','127.0.0.1','localhost'}:raise ValueError('This program targets the course practice gym, not real appointments')
  base=base.rstrip('/')+'/';wait=WebDriverWait(driver,30);driver.get(base);wait.until(EC.presence_of_element_located((By.ID,'home-page')));wait.until(lambda d:'Ready' in d.find_element(By.ID,'database-status-text').text);driver.get(base+'schedule/');wait.until(lambda d:d.find_elements(By.ID,'schedule-page') or d.find_elements(By.ID,'email-input'))
  if driver.find_elements(By.ID,'email-input'):
@@ -23,20 +23,22 @@ def plan(driver,base='https://appbrewery.github.io/gym/',book=False,waitlist=Fal
   if current.get_attribute('data-is-fully-booked')=='true' and not waitlist:summary['full']+=1;continue
   if not book:continue
   completed=False
-  for attempt in range(3):
+  for attempt in range(5):
    current=card()
    if current.get_attribute('data-user-booked')=='true' or current.get_attribute('data-user-waitlisted')=='true':completed=True;break
    button=driver.find_element(By.ID,'book-button-'+ident)
    if not button.is_enabled():time.sleep(.25);continue
-   button.click()
+   driver.execute_script("arguments[0].scrollIntoView({block:'center'})",button);button.click()
    try:
-    wait.until(lambda d:card().get_attribute('data-user-booked')=='true' or card().get_attribute('data-user-waitlisted')=='true' or bool(d.find_elements(By.ID,'class-error-'+ident)))
+    WebDriverWait(driver,8,ignored_exceptions=(StaleElementReferenceException,NoSuchElementException)).until(lambda d:card().get_attribute('data-user-booked')=='true' or card().get_attribute('data-user-waitlisted')=='true' or bool(d.find_elements(By.ID,'class-error-'+ident)))
     current=card()
     if current.get_attribute('data-user-booked')=='true':summary['booked']+=1;completed=True;break
     if current.get_attribute('data-user-waitlisted')=='true':summary['waitlisted']+=1;completed=True;break
-   except (TimeoutException,StaleElementReferenceException):pass
+   except (TimeoutException,StaleElementReferenceException,NoSuchElementException):pass
    time.sleep(.5*(attempt+1))
-  if not completed:summary['failed']+=1
+  if not completed:
+   summary['failed']+=1
+   print('Unconfirmed practice class',ident,card().text,flush=True)
  if book:
   driver.get(base+'my-bookings/');wait.until(EC.presence_of_element_located((By.ID,'my-bookings-page')));wait.until(lambda d:d.find_element(By.ID,'my-bookings-page').get_attribute('data-loading')=='false');page=driver.find_element(By.ID,'my-bookings-page');confirmed=int(page.get_attribute('data-bookings-count'));listed=int(page.get_attribute('data-waitlist-count'));summary['verified_reservations']=confirmed+listed;summary['verification_passed']=confirmed>=summary['booked'] and listed>=summary['waitlisted']
  return summary
