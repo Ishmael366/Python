@@ -42,6 +42,8 @@ Each independent folder has its own run instructions and verification status. A 
 - [Fare Finder](Projects/python-039-flight-deals/) — [Run instructions](Projects/python-039-flight-deals/README.md)
 - [Flight Club](Projects/python-040-flight-club/) — [Run instructions](Projects/python-040-flight-club/README.md)
 - [Story Shelf](Projects/python-045-story-parser/) — [Run instructions](Projects/python-045-story-parser/README.md)
+- [Cookie Strategist](Projects/python-048-cookie-bot/) — [Run instructions](Projects/python-048-cookie-bot/README.md)
+- [Class Planner](Projects/python-049-gym-planner/) — [Run instructions](Projects/python-049-gym-planner/README.md)
 - [Guesswork](Projects/python-055-number-web/) — [Run instructions](Projects/python-055-number-web/README.md)
 - [Open Journal](Projects/python-057-journal-web/) — [Run instructions](Projects/python-057-journal-web/README.md)
 - [Cafe Compass](Projects/python-062-cafe-directory/) — [Run instructions](Projects/python-062-cafe-directory/README.md)

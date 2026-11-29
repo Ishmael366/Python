@@ -1,0 +1,9 @@
+{
+  "id": "python-049-gym-planner",
+  "title": "Class Planner",
+  "status": "implementation_written_compile_passed",
+  "live_browser_verified": false,
+  "model_tests_passed": true,
+  "source_folder": "Projects/python-049-gym-planner",
+  "live_service_verified": false
+}

@@ -348,6 +348,24 @@
     "course_complete": false
   },
   {
+    "id": "python-048-cookie-bot",
+    "title": "Cookie Strategist",
+    "status": "implementation_written_compile_passed",
+    "live_browser_verified": false,
+    "model_tests_passed": true,
+    "source_folder": "Projects/python-048-cookie-bot",
+    "live_service_verified": false
+  },
+  {
+    "id": "python-049-gym-planner",
+    "title": "Class Planner",
+    "status": "implementation_written_compile_passed",
+    "live_browser_verified": false,
+    "model_tests_passed": true,
+    "source_folder": "Projects/python-049-gym-planner",
+    "live_service_verified": false
+  },
+  {
     "id": "python-055-number-web",
     "title": "Guesswork",
     "behavior_tests_passed": true,
