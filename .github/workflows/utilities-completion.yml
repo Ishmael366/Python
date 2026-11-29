@@ -1,0 +1,38 @@
+name: Python utilities completion checks
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/utilities-completion.yml'
+      - 'Projects/python-047-price-watch/**'
+      - 'Projects/python-053-rental-collector/**'
+      - 'Projects/python-093-link-observer/**'
+      - 'Projects/python-096-forecast-window/**'
+      - 'Projects/python-077-array-studio/**'
+      - 'Projects/python-032-birthday-planner/**'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install test dependencies on the runner
+        run: python -m pip install Flask beautifulsoup4 numpy Pillow
+      - name: Run the new project suites separately
+        run: |
+          python - <<'PYTEST'
+          import subprocess,sys
+          projects=['python-047-price-watch', 'python-053-rental-collector', 'python-093-link-observer', 'python-096-forecast-window', 'python-077-array-studio', 'python-032-birthday-planner']
+          failed=[]
+          for project in projects:
+              print('::group::'+project,flush=True)
+              result=subprocess.run([sys.executable,'-B','-m','unittest','-v'],cwd='Projects/'+project)
+              print('::endgroup::',flush=True)
+              if result.returncode:failed.append(project)
+          if failed:raise SystemExit('Failed: '+', '.join(failed))
+          PYTEST

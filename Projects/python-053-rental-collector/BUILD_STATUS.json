@@ -1,0 +1,9 @@
+{
+  "id": "python-053-rental-collector",
+  "day": 53,
+  "title": "Rental Collector",
+  "description": "A rental-listing scraper and CSV exporter with deduplication, URL resolution, and an optional Selenium form-entry adapter. It targets the published practice Zillow clone by default. Form submission requires an explicit flag and your own editable form; no third-party forms are submitted during tests.",
+  "tests_passed": true,
+  "live_service_verified": false,
+  "source_folder": "Projects/python-053-rental-collector"
+}

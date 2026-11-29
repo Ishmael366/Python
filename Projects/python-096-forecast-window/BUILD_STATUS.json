@@ -1,0 +1,9 @@
+{
+  "id": "python-096-forecast-window",
+  "day": 96,
+  "title": "Forecast Window",
+  "description": "A Flask weather website using live Open-Meteo geocoding and forecasts. Server-side HTTPS requests resolve a city and retrieve daily temperatures, precipitation probabilities and weather codes. The interface distinguishes unavailable service data from genuine forecasts; it never substitutes fabricated readings.",
+  "tests_passed": true,
+  "live_service_verified": false,
+  "source_folder": "Projects/python-096-forecast-window"
+}

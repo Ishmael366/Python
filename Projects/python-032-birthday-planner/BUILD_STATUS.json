@@ -1,9 +1,8 @@
 {
   "id": "python-032-birthday-planner",
-  "title": "Birthday Post",
-  "behavior_tests_passed": true,
-  "browser_tested": false,
-  "external_services_tested": false,
-  "source_folder": "Projects/python-032-birthday-planner",
-  "course_complete": false
+  "day": 32,
+  "title": "Birthday Planner",
+  "tests_passed": true,
+  "live_service_verified": false,
+  "source_folder": "Projects/python-032-birthday-planner"
 }

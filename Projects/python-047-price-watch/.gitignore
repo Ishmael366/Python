@@ -1,0 +1,7 @@
+__pycache__/
+.env
+output/
+*.sqlite3
+*.wav
+*.csv
+!sample*.csv

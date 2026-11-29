@@ -1,4 +1,5 @@
 import argparse,csv,calendar,json
+from mailer import send_mail
 from datetime import date
 from email.message import EmailMessage
 from email.utils import parseaddr
@@ -23,8 +24,11 @@ def message(person,sender):
  return msg
 
 def main():
- parser=argparse.ArgumentParser(description='Preview birthday messages; this tool never sends email.')
- parser.add_argument('csv');parser.add_argument('--date',default=date.today().isoformat());parser.add_argument('--sender',default='learner@example.com');args=parser.parse_args()
- people=due_birthdays(args.csv,date.fromisoformat(args.date));print(f'{len(people)} birthday message(s) due. Preview only — nothing sent.')
- for person in people:print(message(person,args.sender).as_string())
+ parser=argparse.ArgumentParser(description='Birthday messages: preview by default; explicit --send enables configured SMTP delivery.')
+ parser.add_argument('--send',action='store_true');parser.add_argument('csv');parser.add_argument('--date',default=date.today().isoformat());parser.add_argument('--sender',default='learner@example.com');args=parser.parse_args()
+ people=due_birthdays(args.csv,date.fromisoformat(args.date));print(f'{len(people)} birthday message(s) due. Prepared for delivery only when --send is present.')
+ for person in people:
+  if args.send:
+   msg=message(person,args.sender);send_mail(person['email'],str(msg['Subject']),msg.get_content(),send=True)
+  else:print(message(person,args.sender).as_string())
 if __name__=='__main__':main()

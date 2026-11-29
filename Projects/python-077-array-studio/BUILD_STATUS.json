@@ -1,0 +1,9 @@
+{
+  "id": "python-077-array-studio",
+  "day": 77,
+  "title": "Array Studio",
+  "description": "A reproducible NumPy image and matrix exploration. It builds an original synthetic RGB field, demonstrates channel slicing, broadcasting, inversion, rotations and matrix products, and exports a labeled contact sheet plus numerical validation. Synthetic image data is clearly identified; no external dataset is needed.",
+  "tests_passed": true,
+  "live_service_verified": false,
+  "source_folder": "Projects/python-077-array-studio"
+}
