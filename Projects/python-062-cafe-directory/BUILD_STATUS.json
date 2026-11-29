@@ -1,8 +1,9 @@
 {
   "id": "python-062-cafe-directory",
+  "day": 62,
   "title": "Cafe Compass",
-  "behavior_tests_passed": true,
-  "browser_tested": false,
+  "status": "wtforms_csv_verification_pending",
+  "tests_passed": false,
   "source_folder": "Projects/python-062-cafe-directory",
-  "course_complete": false
+  "live_service_verified": false
 }

@@ -60,5 +60,34 @@ def create_app(test_config=None):
  def api_items():
   with engine.connect() as c:rows=[dict(x) for x in c.execute(select(items).order_by(items.c.id)).mappings()]
   return jsonify(rows)
+ @app.route('/add',methods=['GET','POST'])
+ def add_form():
+  from forms import CafeForm
+  form=CafeForm();form.csrf.data=session['csrf']
+  if form.validate_on_submit():
+   values=validated({key:getattr(form,key).data for key in ('name','location','wifi','power','coffee')})
+   with engine.begin() as c:c.execute(insert(items).values(**values))
+   return redirect(url_for('index'))
+  return render_template('wtform.html',cfg=CONFIG,form=form),400 if request.method=='POST' else 200
+ @app.get('/export.csv')
+ def export_csv():
+  import io,csv
+  from flask import Response
+  buffer=io.StringIO();writer=csv.DictWriter(buffer,fieldnames=['name','location','wifi','power','coffee']);writer.writeheader()
+  with engine.connect() as c:
+   for row in c.execute(select(items)).mappings():writer.writerow({key:row[key] for key in writer.fieldnames})
+  return Response(buffer.getvalue(),mimetype='text/csv',headers={'Content-Disposition':'attachment; filename=cafes.csv'})
+ @app.post('/import-csv')
+ def import_csv():
+  import io,csv
+  upload=request.files.get('csv')
+  if not upload:abort(400)
+  try:
+   rows=list(csv.DictReader(io.StringIO(upload.read(32768).decode('utf-8-sig'))))
+   if not rows or len(rows)>200:raise ValueError('Use 1–200 CSV rows')
+   values=[validated(row) for row in rows]
+  except (ValueError,UnicodeError,KeyError):abort(400)
+  with engine.begin() as c:c.execute(insert(items),values)
+  return redirect(url_for('index'))
  return app
 if __name__=='__main__':create_app().run(host='127.0.0.1',debug=False)

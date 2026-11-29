@@ -1,0 +1,9 @@
+{
+  "id": "python-056-studio-card",
+  "day": 56,
+  "title": "Studio Card",
+  "description": "A responsive personal name-card website served through Flask and Jinja. It introduces Daniel Nguyen, links directly to the existing portfolio and GitHub profile, and uses a reusable page template with an original CSS monogram. The website provides the actual small Flask build rather than a screenshot-only page.",
+  "tests_passed": true,
+  "live_service_verified": false,
+  "source_folder": "Projects/python-056-studio-card"
+}

@@ -49,6 +49,7 @@ Each independent folder has its own run instructions and verification status. A 
 - [Class Planner](Projects/python-049-gym-planner/) — [Run instructions](Projects/python-049-gym-planner/README.md)
 - [Rental Collector](Projects/python-053-rental-collector/) — [Run instructions](Projects/python-053-rental-collector/README.md)
 - [Guesswork](Projects/python-055-number-web/) — [Run instructions](Projects/python-055-number-web/README.md)
+- [Studio Card](Projects/python-056-studio-card/) — [Run instructions](Projects/python-056-studio-card/README.md)
 - [Open Journal](Projects/python-057-journal-web/) — [Run instructions](Projects/python-057-journal-web/README.md)
 - [Contact Desk](Projects/python-060-contact-desk/) — [Run instructions](Projects/python-060-contact-desk/README.md)
 - [Cafe Compass](Projects/python-062-cafe-directory/) — [Run instructions](Projects/python-062-cafe-directory/README.md)

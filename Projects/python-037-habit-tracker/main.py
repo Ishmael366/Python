@@ -21,7 +21,15 @@ def mutate(action,username,graph,date,quantity=None,write=False,call=request):
  headers={'X-USER-TOKEN':required('PIXELA_TOKEN')};result=call(method,url,data=data,headers=headers)
  if result.get('isSuccess') is not True:raise ValueError('Habit service rejected the operation')
  return {'written':True,'action':action,'date':date}
+def create_graph(username,graph,name,unit='minutes',color='shibafu',write=False,call=request):
+ base=pixel_url(username,graph).rsplit('/',1)[0]
+ if not name.strip() or len(name)>100 or not unit.strip() or len(unit)>32 or color not in {'shibafu','momiji','sora','ichou','ajisai','kuro'}:raise ValueError('Invalid graph settings')
+ data={'id':graph,'name':name.strip(),'unit':unit.strip(),'type':'float','color':color}
+ if not write:return {'graph':data,'written':False}
+ result=call('POST',base,data=data,headers={'X-USER-TOKEN':required('PIXELA_TOKEN')})
+ if result.get('isSuccess') is not True:raise ValueError('Habit service rejected graph creation')
+ return {'graph':graph,'written':True}
 if __name__=='__main__':
- p=argparse.ArgumentParser();p.add_argument('action',choices=['add','update','delete']);p.add_argument('username');p.add_argument('graph');p.add_argument('date');p.add_argument('--quantity');p.add_argument('--write',action='store_true');a=p.parse_args()
- try:print(json.dumps(mutate(a.action,a.username,a.graph,a.date,a.quantity,a.write),indent=2))
+ p=argparse.ArgumentParser();p.add_argument('action',choices=['add','update','delete','create-graph']);p.add_argument('username');p.add_argument('graph');p.add_argument('date',nargs='?',default=datetime.now().strftime('%Y%m%d'));p.add_argument('--name');p.add_argument('--unit',default='minutes');p.add_argument('--quantity');p.add_argument('--write',action='store_true');a=p.parse_args()
+ try:print(json.dumps(create_graph(a.username,a.graph,a.name or a.graph,a.unit,write=a.write) if a.action=='create-graph' else mutate(a.action,a.username,a.graph,a.date,a.quantity,a.write),indent=2))
  except (ValueError,RuntimeError) as e:p.exit(1,str(e)+'\n')
