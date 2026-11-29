@@ -5,6 +5,6 @@
   "editor_or_external_service_tested": false,
   "cli_smoke_passed": true,
   "id": "python-007-hangman",
-  "source_folder": "projects/python-007-hangman",
+  "source_folder": "Projects/python-007-hangman",
   "course_complete": false
 }

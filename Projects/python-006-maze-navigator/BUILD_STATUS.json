@@ -5,6 +5,6 @@
   "editor_or_external_service_tested": false,
   "cli_smoke_passed": true,
   "id": "python-006-maze-navigator",
-  "source_folder": "projects/python-006-maze-navigator",
+  "source_folder": "Projects/python-006-maze-navigator",
   "course_complete": false
 }

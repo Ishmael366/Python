@@ -5,6 +5,6 @@
   "editor_or_external_service_tested": false,
   "cli_smoke_passed": true,
   "id": "python-011-blackjack",
-  "source_folder": "projects/python-011-blackjack",
+  "source_folder": "Projects/python-011-blackjack",
   "course_complete": false
 }

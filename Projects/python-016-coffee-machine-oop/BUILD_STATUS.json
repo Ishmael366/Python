@@ -5,6 +5,6 @@
   "editor_or_external_service_tested": false,
   "cli_smoke_passed": true,
   "id": "python-016-coffee-machine-oop",
-  "source_folder": "projects/python-016-coffee-machine-oop",
+  "source_folder": "Projects/python-016-coffee-machine-oop",
   "course_complete": false
 }

@@ -6,7 +6,7 @@
     "editor_or_external_service_tested": false,
     "cli_smoke_passed": true,
     "id": "python-001-band-name",
-    "source_folder": "projects/python-001-band-name",
+    "source_folder": "Projects/python-001-band-name",
     "course_complete": false
   },
   {
@@ -16,7 +16,7 @@
     "editor_or_external_service_tested": false,
     "cli_smoke_passed": true,
     "id": "python-002-tip-splitter",
-    "source_folder": "projects/python-002-tip-splitter",
+    "source_folder": "Projects/python-002-tip-splitter",
     "course_complete": false
   },
   {
@@ -26,7 +26,7 @@
     "editor_or_external_service_tested": false,
     "cli_smoke_passed": true,
     "id": "python-003-treasure-island",
-    "source_folder": "projects/python-003-treasure-island",
+    "source_folder": "Projects/python-003-treasure-island",
     "course_complete": false
   },
   {
@@ -36,7 +36,7 @@
     "editor_or_external_service_tested": false,
     "cli_smoke_passed": true,
     "id": "python-004-rock-paper-scissors",
-    "source_folder": "projects/python-004-rock-paper-scissors",
+    "source_folder": "Projects/python-004-rock-paper-scissors",
     "course_complete": false
   },
   {
@@ -46,7 +46,7 @@
     "editor_or_external_service_tested": false,
     "cli_smoke_passed": true,
     "id": "python-005-password-generator",
-    "source_folder": "projects/python-005-password-generator",
+    "source_folder": "Projects/python-005-password-generator",
     "course_complete": false
   },
   {
@@ -56,7 +56,7 @@
     "editor_or_external_service_tested": false,
     "cli_smoke_passed": true,
     "id": "python-006-maze-navigator",
-    "source_folder": "projects/python-006-maze-navigator",
+    "source_folder": "Projects/python-006-maze-navigator",
     "course_complete": false
   },
   {
@@ -66,7 +66,7 @@
     "editor_or_external_service_tested": false,
     "cli_smoke_passed": true,
     "id": "python-007-hangman",
-    "source_folder": "projects/python-007-hangman",
+    "source_folder": "Projects/python-007-hangman",
     "course_complete": false
   },
   {
@@ -76,7 +76,7 @@
     "editor_or_external_service_tested": false,
     "cli_smoke_passed": true,
     "id": "python-008-caesar-cipher",
-    "source_folder": "projects/python-008-caesar-cipher",
+    "source_folder": "Projects/python-008-caesar-cipher",
     "course_complete": false
   },
   {
@@ -86,7 +86,7 @@
     "editor_or_external_service_tested": false,
     "cli_smoke_passed": true,
     "id": "python-009-secret-auction",
-    "source_folder": "projects/python-009-secret-auction",
+    "source_folder": "Projects/python-009-secret-auction",
     "course_complete": false
   },
   {
@@ -96,7 +96,7 @@
     "editor_or_external_service_tested": false,
     "cli_smoke_passed": true,
     "id": "python-010-calculator",
-    "source_folder": "projects/python-010-calculator",
+    "source_folder": "Projects/python-010-calculator",
     "course_complete": false
   },
   {
@@ -106,7 +106,7 @@
     "editor_or_external_service_tested": false,
     "cli_smoke_passed": true,
     "id": "python-011-blackjack",
-    "source_folder": "projects/python-011-blackjack",
+    "source_folder": "Projects/python-011-blackjack",
     "course_complete": false
   },
   {
@@ -116,7 +116,7 @@
     "editor_or_external_service_tested": false,
     "cli_smoke_passed": true,
     "id": "python-012-number-guessing",
-    "source_folder": "projects/python-012-number-guessing",
+    "source_folder": "Projects/python-012-number-guessing",
     "course_complete": false
   },
   {
@@ -126,7 +126,7 @@
     "editor_or_external_service_tested": false,
     "cli_smoke_passed": true,
     "id": "python-014-higher-lower",
-    "source_folder": "projects/python-014-higher-lower",
+    "source_folder": "Projects/python-014-higher-lower",
     "course_complete": false
   },
   {
@@ -136,7 +136,7 @@
     "editor_or_external_service_tested": false,
     "cli_smoke_passed": true,
     "id": "python-015-coffee-machine",
-    "source_folder": "projects/python-015-coffee-machine",
+    "source_folder": "Projects/python-015-coffee-machine",
     "course_complete": false
   },
   {
@@ -146,7 +146,7 @@
     "editor_or_external_service_tested": false,
     "cli_smoke_passed": true,
     "id": "python-016-coffee-machine-oop",
-    "source_folder": "projects/python-016-coffee-machine-oop",
+    "source_folder": "Projects/python-016-coffee-machine-oop",
     "course_complete": false
   },
   {
@@ -156,7 +156,7 @@
     "editor_or_external_service_tested": false,
     "cli_smoke_passed": true,
     "id": "python-017-quiz-game",
-    "source_folder": "projects/python-017-quiz-game",
+    "source_folder": "Projects/python-017-quiz-game",
     "course_complete": false
   },
   {
@@ -165,7 +165,7 @@
     "model_tests_passed": true,
     "gui_visually_tested": false,
     "id": "python-018-dot-field",
-    "source_folder": "projects/python-018-dot-field",
+    "source_folder": "Projects/python-018-dot-field",
     "course_complete": false
   },
   {
@@ -174,7 +174,7 @@
     "model_tests_passed": true,
     "gui_visually_tested": false,
     "id": "python-019-turtle-race",
-    "source_folder": "projects/python-019-turtle-race",
+    "source_folder": "Projects/python-019-turtle-race",
     "course_complete": false
   },
   {
@@ -183,7 +183,7 @@
     "model_tests_passed": true,
     "gui_visually_tested": false,
     "id": "python-019-sketch-pad",
-    "source_folder": "projects/python-019-sketch-pad",
+    "source_folder": "Projects/python-019-sketch-pad",
     "course_complete": false
   },
   {
@@ -192,7 +192,7 @@
     "model_tests_passed": true,
     "gui_visually_tested": false,
     "id": "python-020-snake",
-    "source_folder": "projects/python-020-snake",
+    "source_folder": "Projects/python-020-snake",
     "course_complete": false
   },
   {
@@ -201,7 +201,7 @@
     "model_tests_passed": true,
     "gui_visually_tested": false,
     "id": "python-022-pong",
-    "source_folder": "projects/python-022-pong",
+    "source_folder": "Projects/python-022-pong",
     "course_complete": false
   },
   {
@@ -210,7 +210,7 @@
     "model_tests_passed": true,
     "gui_visually_tested": false,
     "id": "python-023-turtle-crossing",
-    "source_folder": "projects/python-023-turtle-crossing",
+    "source_folder": "Projects/python-023-turtle-crossing",
     "course_complete": false
   },
   {
@@ -219,7 +219,7 @@
     "model_tests_passed": true,
     "gui_visually_tested": false,
     "id": "python-024-mail-merge",
-    "source_folder": "projects/python-024-mail-merge",
+    "source_folder": "Projects/python-024-mail-merge",
     "course_complete": false
   },
   {
@@ -228,7 +228,7 @@
     "model_tests_passed": true,
     "gui_visually_tested": false,
     "id": "python-026-phonetic-alphabet",
-    "source_folder": "projects/python-026-phonetic-alphabet",
+    "source_folder": "Projects/python-026-phonetic-alphabet",
     "course_complete": false
   },
   {
@@ -237,7 +237,7 @@
     "model_tests_passed": true,
     "gui_visually_tested": false,
     "id": "python-027-distance-converter",
-    "source_folder": "projects/python-027-distance-converter",
+    "source_folder": "Projects/python-027-distance-converter",
     "course_complete": false
   },
   {
@@ -246,7 +246,7 @@
     "model_tests_passed": true,
     "gui_visually_tested": false,
     "id": "python-028-focus-timer",
-    "source_folder": "projects/python-028-focus-timer",
+    "source_folder": "Projects/python-028-focus-timer",
     "course_complete": false
   },
   {
@@ -254,7 +254,7 @@
     "title": "Password Notebook",
     "model_tests_passed": true,
     "gui_visually_tested": false,
-    "source_folder": "projects/python-029-password-notebook",
+    "source_folder": "Projects/python-029-password-notebook",
     "course_complete": false
   },
   {
@@ -262,7 +262,7 @@
     "title": "Word Window",
     "model_tests_passed": true,
     "gui_visually_tested": false,
-    "source_folder": "projects/python-031-flashcards",
+    "source_folder": "Projects/python-031-flashcards",
     "course_complete": false
   },
   {
@@ -270,7 +270,7 @@
     "title": "True or False",
     "model_tests_passed": true,
     "gui_visually_tested": false,
-    "source_folder": "projects/python-034-quiz-window",
+    "source_folder": "Projects/python-034-quiz-window",
     "course_complete": false
   },
   {
@@ -278,7 +278,7 @@
     "title": "Morse Code",
     "model_tests_passed": true,
     "gui_visually_tested": false,
-    "source_folder": "projects/python-082-morse-code",
+    "source_folder": "Projects/python-082-morse-code",
     "course_complete": false
   },
   {
@@ -286,7 +286,7 @@
     "title": "Tic Tac Toe",
     "model_tests_passed": true,
     "gui_visually_tested": false,
-    "source_folder": "projects/python-084-tic-tac-toe",
+    "source_folder": "Projects/python-084-tic-tac-toe",
     "course_complete": false
   },
   {
@@ -294,7 +294,7 @@
     "title": "Image Signature",
     "model_tests_passed": true,
     "gui_visually_tested": false,
-    "source_folder": "projects/python-085-image-watermark",
+    "source_folder": "Projects/python-085-image-watermark",
     "course_complete": false
   },
   {
@@ -302,7 +302,7 @@
     "title": "Type Sprint",
     "model_tests_passed": true,
     "gui_visually_tested": false,
-    "source_folder": "projects/python-086-typing-speed",
+    "source_folder": "Projects/python-086-typing-speed",
     "course_complete": false
   },
   {
@@ -310,7 +310,7 @@
     "title": "Colour Pocket",
     "model_tests_passed": true,
     "gui_visually_tested": false,
-    "source_folder": "projects/python-092-image-palette",
+    "source_folder": "Projects/python-092-image-palette",
     "course_complete": false
   },
   {
@@ -318,7 +318,7 @@
     "title": "Duplicate Audit",
     "model_tests_passed": true,
     "gui_visually_tested": false,
-    "source_folder": "projects/python-098-duplicate-audit",
+    "source_folder": "Projects/python-098-duplicate-audit",
     "course_complete": false
   },
   {
@@ -326,7 +326,7 @@
     "title": "Station Watch",
     "model_tests_passed": true,
     "gui_visually_tested": false,
-    "source_folder": "projects/python-033-iss-observer",
+    "source_folder": "Projects/python-033-iss-observer",
     "course_complete": false
   },
   {
@@ -334,7 +334,7 @@
     "title": "Brick Breaker",
     "model_tests_passed": true,
     "gui_visually_tested": false,
-    "source_folder": "projects/python-087-breakout",
+    "source_folder": "Projects/python-087-breakout",
     "course_complete": false
   },
   {
@@ -342,7 +342,7 @@
     "title": "Star Patrol",
     "model_tests_passed": true,
     "gui_visually_tested": false,
-    "source_folder": "projects/python-095-space-invaders",
+    "source_folder": "Projects/python-095-space-invaders",
     "course_complete": false
   },
   {
@@ -350,7 +350,7 @@
     "title": "Keep Writing",
     "model_tests_passed": true,
     "gui_visually_tested": false,
-    "source_folder": "projects/python-090-disappearing-writer",
+    "source_folder": "Projects/python-090-disappearing-writer",
     "course_complete": false
   },
   {
@@ -359,7 +359,7 @@
     "behavior_tests_passed": true,
     "browser_tested": false,
     "external_services_tested": false,
-    "source_folder": "projects/python-032-birthday-planner",
+    "source_folder": "Projects/python-032-birthday-planner",
     "course_complete": false
   },
   {
@@ -368,7 +368,7 @@
     "behavior_tests_passed": true,
     "browser_tested": false,
     "external_services_tested": false,
-    "source_folder": "projects/python-045-story-parser",
+    "source_folder": "Projects/python-045-story-parser",
     "course_complete": false
   },
   {
@@ -377,7 +377,7 @@
     "behavior_tests_passed": true,
     "browser_tested": false,
     "external_services_tested": false,
-    "source_folder": "projects/python-055-number-web",
+    "source_folder": "Projects/python-055-number-web",
     "course_complete": false
   },
   {
@@ -386,7 +386,7 @@
     "behavior_tests_passed": true,
     "browser_tested": false,
     "external_services_tested": false,
-    "source_folder": "projects/python-057-journal-web",
+    "source_folder": "Projects/python-057-journal-web",
     "course_complete": false
   },
   {
@@ -394,7 +394,7 @@
     "title": "Cafe Compass",
     "behavior_tests_passed": true,
     "browser_tested": false,
-    "source_folder": "projects/python-062-cafe-directory",
+    "source_folder": "Projects/python-062-cafe-directory",
     "course_complete": false
   },
   {
@@ -402,7 +402,7 @@
     "title": "My Bookshelf",
     "behavior_tests_passed": true,
     "browser_tested": false,
-    "source_folder": "projects/python-063-bookshelf",
+    "source_folder": "Projects/python-063-bookshelf",
     "course_complete": false
   },
   {
@@ -410,7 +410,7 @@
     "title": "Picture House",
     "behavior_tests_passed": true,
     "browser_tested": false,
-    "source_folder": "projects/python-064-movie-library",
+    "source_folder": "Projects/python-064-movie-library",
     "course_complete": false
   },
   {
@@ -418,7 +418,7 @@
     "title": "Next Step",
     "behavior_tests_passed": true,
     "browser_tested": false,
-    "source_folder": "projects/python-089-task-board",
+    "source_folder": "Projects/python-089-task-board",
     "course_complete": false
   }
 ]
