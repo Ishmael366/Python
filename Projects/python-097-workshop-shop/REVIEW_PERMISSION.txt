@@ -1,0 +1,1 @@
+Independently authored application; preserve dependency licenses.

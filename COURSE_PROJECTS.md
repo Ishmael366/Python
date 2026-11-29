@@ -27,6 +27,7 @@ Each independent folder has its own run instructions and verification status. A 
 - [Pong](Projects/python-022-pong/) — [Run instructions](Projects/python-022-pong/README.md)
 - [Turtle Crossing](Projects/python-023-turtle-crossing/) — [Run instructions](Projects/python-023-turtle-crossing/README.md)
 - [Mail Merge](Projects/python-024-mail-merge/) — [Run instructions](Projects/python-024-mail-merge/README.md)
+- [State Atlas](Projects/python-025-state-atlas/) — [Run instructions](Projects/python-025-state-atlas/README.md)
 - [Phonetic Alphabet](Projects/python-026-phonetic-alphabet/) — [Run instructions](Projects/python-026-phonetic-alphabet/README.md)
 - [Distance Converter](Projects/python-027-distance-converter/) — [Run instructions](Projects/python-027-distance-converter/README.md)
 - [Focus Timer](Projects/python-028-focus-timer/) — [Run instructions](Projects/python-028-focus-timer/README.md)
@@ -48,6 +49,7 @@ Each independent folder has its own run instructions and verification status. A 
 - [Rental Collector](Projects/python-053-rental-collector/) — [Run instructions](Projects/python-053-rental-collector/README.md)
 - [Guesswork](Projects/python-055-number-web/) — [Run instructions](Projects/python-055-number-web/README.md)
 - [Open Journal](Projects/python-057-journal-web/) — [Run instructions](Projects/python-057-journal-web/README.md)
+- [Contact Desk](Projects/python-060-contact-desk/) — [Run instructions](Projects/python-060-contact-desk/README.md)
 - [Cafe Compass](Projects/python-062-cafe-directory/) — [Run instructions](Projects/python-062-cafe-directory/README.md)
 - [My Bookshelf](Projects/python-063-bookshelf/) — [Run instructions](Projects/python-063-bookshelf/README.md)
 - [Picture House](Projects/python-064-movie-library/) — [Run instructions](Projects/python-064-movie-library/README.md)
@@ -61,10 +63,12 @@ Each independent folder has its own run instructions and verification status. A 
 - [Brick Breaker](Projects/python-087-breakout/) — [Run instructions](Projects/python-087-breakout/README.md)
 - [Next Step](Projects/python-089-task-board/) — [Run instructions](Projects/python-089-task-board/README.md)
 - [Keep Writing](Projects/python-090-disappearing-writer/) — [Run instructions](Projects/python-090-disappearing-writer/README.md)
+- [Page Voice](Projects/python-091-page-voice/) — [Run instructions](Projects/python-091-page-voice/README.md)
 - [Colour Pocket](Projects/python-092-image-palette/) — [Run instructions](Projects/python-092-image-palette/README.md)
 - [Link Observer](Projects/python-093-link-observer/) — [Run instructions](Projects/python-093-link-observer/README.md)
 - [Star Patrol](Projects/python-095-space-invaders/) — [Run instructions](Projects/python-095-space-invaders/README.md)
 - [Forecast Window](Projects/python-096-forecast-window/) — [Run instructions](Projects/python-096-forecast-window/README.md)
+- [Workshop Supply](Projects/python-097-workshop-shop/) — [Run instructions](Projects/python-097-workshop-shop/README.md)
 - [Duplicate Audit](Projects/python-098-duplicate-audit/) — [Run instructions](Projects/python-098-duplicate-audit/README.md)
 
 Download this repository with Code → Download ZIP, then open the individual project folder. Existing Pandas data and earlier notebooks are preserved. Keep credentials and private runtime data out of Git.

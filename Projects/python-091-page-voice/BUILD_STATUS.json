@@ -1,0 +1,9 @@
+{
+  "id": "python-091-page-voice",
+  "day": 91,
+  "title": "Page Voice",
+  "description": "An offline PDF-to-audiobook command-line tool. It extracts selected text-bearing pages with pypdf, normalizes whitespace, synthesizes a WAV through a locally installed eSpeak NG executable, and preserves existing outputs. Scanned PDFs require OCR first; encrypted files require an optional password. No document content is uploaded to a speech service.",
+  "tests_passed": false,
+  "live_service_verified": false,
+  "source_folder": "Projects/python-091-page-voice"
+}

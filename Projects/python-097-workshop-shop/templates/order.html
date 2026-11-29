@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>Order {{order.id}} reserved.</h1><p>{{order.status}} · {{order.created_at}}</p>{% for line in items %}<article><h2>{{line.name}}</h2><p>{{line.quantity}} × {{money(line.unit_cents)}}</p></article>{% endfor %}<h2>Total {{money(order.total_cents)}}</h2><p>No online payment has been taken.</p>{% endblock %}

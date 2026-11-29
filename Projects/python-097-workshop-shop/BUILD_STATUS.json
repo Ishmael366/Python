@@ -1,0 +1,9 @@
+{
+  "id": "python-097-workshop-shop",
+  "day": 97,
+  "title": "Workshop Supply",
+  "description": "A catalog, cart, account and atomic stock-reservation shop with pay-on-collection checkout.",
+  "tests_passed": true,
+  "live_service_verified": false,
+  "source_folder": "Projects/python-097-workshop-shop"
+}

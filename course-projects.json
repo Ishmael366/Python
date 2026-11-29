@@ -223,6 +223,15 @@
     "course_complete": false
   },
   {
+    "id": "python-025-state-atlas",
+    "day": 25,
+    "title": "State Atlas",
+    "description": "A 50-state geography quiz backed by a Pandas CSV. An original labeled tile cartogram places each correct answer, tracks the score without duplicates, and exports missed states for later practice. Alaska and Hawaii use inset positions; the cartogram is schematic rather than a geographic boundary map.",
+    "tests_passed": true,
+    "live_service_verified": false,
+    "source_folder": "Projects/python-025-state-atlas"
+  },
+  {
     "day": 26,
     "title": "Phonetic Alphabet",
     "model_tests_passed": true,
@@ -401,6 +410,15 @@
     "course_complete": false
   },
   {
+    "id": "python-060-contact-desk",
+    "day": 60,
+    "title": "Contact Desk",
+    "description": "A Flask contact page with a validated POST form, CSRF protection, rate limiting and authenticated STARTTLS email delivery. Recipient and SMTP settings stay server-side. Without configured delivery the page clearly reports that no message was sent.",
+    "tests_passed": true,
+    "live_service_verified": false,
+    "source_folder": "Projects/python-060-contact-desk"
+  },
+  {
     "id": "python-062-cafe-directory",
     "title": "Cafe Compass",
     "behavior_tests_passed": true,
@@ -506,6 +524,15 @@
     "course_complete": false
   },
   {
+    "id": "python-091-page-voice",
+    "day": 91,
+    "title": "Page Voice",
+    "description": "An offline PDF-to-audiobook command-line tool. It extracts selected text-bearing pages with pypdf, normalizes whitespace, synthesizes a WAV through a locally installed eSpeak NG executable, and preserves existing outputs. Scanned PDFs require OCR first; encrypted files require an optional password. No document content is uploaded to a speech service.",
+    "tests_passed": false,
+    "live_service_verified": false,
+    "source_folder": "Projects/python-091-page-voice"
+  },
+  {
     "id": "python-092-image-palette",
     "title": "Colour Pocket",
     "model_tests_passed": true,
@@ -538,6 +565,15 @@
     "tests_passed": true,
     "live_service_verified": false,
     "source_folder": "Projects/python-096-forecast-window"
+  },
+  {
+    "id": "python-097-workshop-shop",
+    "day": 97,
+    "title": "Workshop Supply",
+    "description": "A catalog, cart, account and atomic stock-reservation shop with pay-on-collection checkout.",
+    "tests_passed": true,
+    "live_service_verified": false,
+    "source_folder": "Projects/python-097-workshop-shop"
   },
   {
     "id": "python-098-duplicate-audit",

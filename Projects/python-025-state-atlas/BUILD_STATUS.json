@@ -1,0 +1,9 @@
+{
+  "id": "python-025-state-atlas",
+  "day": 25,
+  "title": "State Atlas",
+  "description": "A 50-state geography quiz backed by a Pandas CSV. An original labeled tile cartogram places each correct answer, tracks the score without duplicates, and exports missed states for later practice. Alaska and Hawaii use inset positions; the cartogram is schematic rather than a geographic boundary map.",
+  "tests_passed": true,
+  "live_service_verified": false,
+  "source_folder": "Projects/python-025-state-atlas"
+}

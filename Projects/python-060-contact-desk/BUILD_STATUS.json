@@ -1,0 +1,9 @@
+{
+  "id": "python-060-contact-desk",
+  "day": 60,
+  "title": "Contact Desk",
+  "description": "A Flask contact page with a validated POST form, CSRF protection, rate limiting and authenticated STARTTLS email delivery. Recipient and SMTP settings stay server-side. Without configured delivery the page clearly reports that no message was sent.",
+  "tests_passed": true,
+  "live_service_verified": false,
+  "source_folder": "Projects/python-060-contact-desk"
+}

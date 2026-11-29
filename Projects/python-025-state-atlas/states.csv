@@ -1,0 +1,51 @@
+state,col,row
+Alabama,6,6
+Alaska,0,7
+Arizona,1,5
+Arkansas,4,5
+California,0,4
+Colorado,2,4
+Connecticut,9,3
+Delaware,8,4
+Florida,8,7
+Georgia,7,6
+Hawaii,1,7
+Idaho,1,2
+Illinois,5,3
+Indiana,6,3
+Iowa,4,3
+Kansas,3,4
+Kentucky,6,4
+Louisiana,4,6
+Maine,10,0
+Maryland,8,5
+Massachusetts,9,2
+Michigan,6,2
+Minnesota,4,1
+Mississippi,5,6
+Missouri,4,4
+Montana,2,1
+Nebraska,3,3
+Nevada,1,4
+New Hampshire,10,1
+New Jersey,9,4
+New Mexico,2,5
+New York,8,2
+North Carolina,7,5
+North Dakota,3,1
+Ohio,7,3
+Oklahoma,3,5
+Oregon,0,3
+Pennsylvania,8,3
+Rhode Island,10,3
+South Carolina,8,6
+South Dakota,3,2
+Tennessee,5,5
+Texas,3,6
+Utah,1,3
+Vermont,9,1
+Virginia,7,4
+Washington,0,2
+West Virginia,6,5
+Wisconsin,5,2
+Wyoming,2,2
