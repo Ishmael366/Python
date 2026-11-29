@@ -1,0 +1,12 @@
+{
+  "id": "python-099-orbit-ledger",
+  "day": 99,
+  "title": "Orbit Ledger",
+  "description": "A space-race analysis built from the primary GCAT orbital launch log. Payload rows are deduplicated to launch attempts before comparing years, launch states, agencies and sites. Outcome codes remain visible and launch costs are not invented.",
+  "status": "real_data_verification_pending",
+  "tests_passed": false,
+  "real_data_analysis_verified": false,
+  "data_source": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), orbital launch log \u00b7 https://planet4589.org/space/gcat/ \u00b7 CC BY",
+  "source_folder": "Projects/python-099-orbit-ledger",
+  "live_service_verified": false
+}

@@ -1,0 +1,12 @@
+{
+  "id": "python-100-civic-record",
+  "day": 100,
+  "title": "Civic Record",
+  "description": "An auditable analysis of fatal police shootings in the United States. It examines annual recorded counts, state distribution, ages, recorded race and body-camera fields, while quantifying missing data. The report does not treat this shooting-specific dataset as all police-related deaths or infer population-adjusted risk without denominators.",
+  "status": "real_data_verification_pending",
+  "tests_passed": false,
+  "real_data_analysis_verified": false,
+  "data_source": "The Washington Post Fatal Force database v2 \u00b7 https://github.com/washingtonpost/data-police-shootings \u00b7 CC BY-NC-SA 4.0",
+  "source_folder": "Projects/python-100-civic-record",
+  "live_service_verified": false
+}

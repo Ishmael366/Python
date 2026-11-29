@@ -1,0 +1,60 @@
+name: Course analytics verification
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/analytics-completion.yml'
+      - 'Projects/python-07*/main.py'
+      - 'Projects/python-07*/test_main.py'
+      - 'Projects/python-080*/main.py'
+      - 'Projects/python-081*/main.py'
+      - 'Projects/python-081*/test_main.py'
+      - 'Projects/python-099*/main.py'
+      - 'Projects/python-100*/main.py'
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install analytics dependencies on the runner only
+        run: python -m pip install pandas numpy matplotlib seaborn plotly scipy scikit-learn pyreadr
+      - name: Verify course calculations with explicitly synthetic fixtures
+        run: |
+          python - <<'PYTEST'
+          import subprocess,sys
+          names=['python-072-major-outlook','python-073-language-trends','python-074-brick-archive','python-075-search-and-markets','python-076-app-market','python-078-cinema-economics','python-081-housing-model']
+          failed=[]
+          for name in names:
+              result=subprocess.run([sys.executable,'-B','-m','unittest','-v'],cwd='Projects/'+name)
+              if result.returncode:failed.append(name)
+          if failed:raise SystemExit('Failed fixture checks: '+', '.join(failed))
+          PYTEST
+      - name: Generate four real primary-data reports in disposable runner storage
+        run: |
+          python - <<'PYREPORT'
+          import subprocess,sys
+          names=['python-079-nobel-atlas','python-080-handwashing-record','python-099-orbit-ledger','python-100-civic-record']
+          failed=[]
+          for name in names:
+              print('::group::'+name,flush=True)
+              result=subprocess.run([sys.executable,'-B','main.py','--output','output'],cwd='Projects/'+name)
+              print('::endgroup::',flush=True)
+              if result.returncode:failed.append(name)
+          if failed:raise SystemExit('Failed primary-data reports: '+', '.join(failed))
+          PYREPORT
+      - name: Publish only derived reports to this repository
+        run: |
+          git config user.name 'Course report builder'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f Projects/python-079-nobel-atlas/output Projects/python-080-handwashing-record/output Projects/python-099-orbit-ledger/output Projects/python-100-civic-record/output
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish reproducible primary-data analysis reports'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

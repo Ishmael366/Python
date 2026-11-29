@@ -1,0 +1,12 @@
+{
+  "id": "python-078-cinema-economics",
+  "day": 78,
+  "title": "Cinema Economics",
+  "description": "A film-budget and revenue analysis with currency cleaning, release-date filtering, zero-revenue inspection, Seaborn visualisation and reproducible linear regression. It separates descriptive relationships from held-out prediction and records the limitations of reported revenue and missing values.",
+  "status": "analysis_implemented_awaiting_original_dataset",
+  "tests_passed": false,
+  "real_data_analysis_verified": false,
+  "data_required": true,
+  "source_folder": "Projects/python-078-cinema-economics",
+  "live_service_verified": false
+}

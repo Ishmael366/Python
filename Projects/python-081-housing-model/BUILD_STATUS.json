@@ -1,0 +1,12 @@
+{
+  "id": "python-081-housing-model",
+  "day": 81,
+  "title": "Housing Lens",
+  "description": "A reproducible housing-regression pipeline with a held-out test set, train-only imputation and scaling, cross-validation, baseline comparison, residual inspection and downloadable predictions. It requires the original course housing CSV and makes no claim about current home values.",
+  "status": "analysis_implemented_awaiting_original_dataset",
+  "tests_passed": false,
+  "real_data_analysis_verified": false,
+  "data_required": true,
+  "source_folder": "Projects/python-081-housing-model",
+  "live_service_verified": false
+}

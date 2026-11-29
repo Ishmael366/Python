@@ -1,0 +1,12 @@
+{
+  "id": "python-072-major-outlook",
+  "day": 72,
+  "title": "Major Outlook",
+  "description": "A Pandas exploration of starting and mid-career salary distributions by college major. It cleans currency fields, compares earning potential and percentile spread, ranks majors and groups results by academic field. Original course salary data must be supplied; no salary findings are invented.",
+  "status": "analysis_implemented_awaiting_original_dataset",
+  "tests_passed": false,
+  "real_data_analysis_verified": false,
+  "data_required": true,
+  "source_folder": "Projects/python-072-major-outlook",
+  "live_service_verified": false
+}

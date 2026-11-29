@@ -1,0 +1,12 @@
+{
+  "id": "python-075-search-and-markets",
+  "day": 75,
+  "title": "Search & Signals",
+  "description": "A time-series comparison of search interest, Tesla prices, Bitcoin prices and unemployment. Daily prices are resampled to monthly means, date axes are aligned, and three dual-axis panels expose changes in scale and time. Correlations are descriptive and do not establish causality or investment value.",
+  "status": "analysis_implemented_awaiting_original_dataset",
+  "tests_passed": false,
+  "real_data_analysis_verified": false,
+  "data_required": true,
+  "source_folder": "Projects/python-075-search-and-markets",
+  "live_service_verified": false
+}
