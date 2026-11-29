@@ -476,6 +476,7 @@
     "tests_passed": false,
     "real_data_analysis_verified": false,
     "data_required": true,
+    "fixture_tests_passed": true,
     "source_folder": "Projects/python-072-major-outlook",
     "live_service_verified": false
   },
@@ -488,6 +489,7 @@
     "tests_passed": false,
     "real_data_analysis_verified": false,
     "data_required": true,
+    "fixture_tests_passed": true,
     "source_folder": "Projects/python-073-language-trends",
     "live_service_verified": false
   },
@@ -500,6 +502,7 @@
     "tests_passed": false,
     "real_data_analysis_verified": false,
     "data_required": true,
+    "fixture_tests_passed": true,
     "source_folder": "Projects/python-074-brick-archive",
     "live_service_verified": false
   },
@@ -512,6 +515,7 @@
     "tests_passed": false,
     "real_data_analysis_verified": false,
     "data_required": true,
+    "fixture_tests_passed": true,
     "source_folder": "Projects/python-075-search-and-markets",
     "live_service_verified": false
   },
@@ -524,6 +528,7 @@
     "tests_passed": false,
     "real_data_analysis_verified": false,
     "data_required": true,
+    "fixture_tests_passed": true,
     "source_folder": "Projects/python-076-app-market",
     "live_service_verified": false
   },
@@ -545,6 +550,7 @@
     "tests_passed": false,
     "real_data_analysis_verified": false,
     "data_required": true,
+    "fixture_tests_passed": true,
     "source_folder": "Projects/python-078-cinema-economics",
     "live_service_verified": false
   },
@@ -581,6 +587,7 @@
     "tests_passed": false,
     "real_data_analysis_verified": false,
     "data_required": true,
+    "fixture_tests_passed": true,
     "source_folder": "Projects/python-081-housing-model",
     "live_service_verified": false
   },

@@ -7,6 +7,7 @@
   "tests_passed": false,
   "real_data_analysis_verified": false,
   "data_required": true,
+  "fixture_tests_passed": true,
   "source_folder": "Projects/python-073-language-trends",
   "live_service_verified": false
 }
