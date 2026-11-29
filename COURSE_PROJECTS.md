@@ -76,6 +76,7 @@ Each independent folder has its own run instructions and verification status. A 
 - [Page Voice](Projects/python-091-page-voice/) — [Run instructions](Projects/python-091-page-voice/README.md)
 - [Colour Pocket](Projects/python-092-image-palette/) — [Run instructions](Projects/python-092-image-palette/README.md)
 - [Link Observer](Projects/python-093-link-observer/) — [Run instructions](Projects/python-093-link-observer/README.md)
+- [Dinosaur Pilot](Projects/python-094-dinosaur-pilot/) — [Run instructions](Projects/python-094-dinosaur-pilot/README.md)
 - [Star Patrol](Projects/python-095-space-invaders/) — [Run instructions](Projects/python-095-space-invaders/README.md)
 - [Forecast Window](Projects/python-096-forecast-window/) — [Run instructions](Projects/python-096-forecast-window/README.md)
 - [Workshop Supply](Projects/python-097-workshop-shop/) — [Run instructions](Projects/python-097-workshop-shop/README.md)

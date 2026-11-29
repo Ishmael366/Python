@@ -12,6 +12,7 @@ def plan(driver,base='https://appbrewery.github.io/gym/',book=False,waitlist=Fal
  if driver.find_elements(By.ID,'email-input'):
   driver.find_element(By.ID,'email-input').send_keys(email or os.environ.get('GYM_EMAIL','student@test.com'));driver.find_element(By.ID,'password-input').send_keys(password or os.environ.get('GYM_PASSWORD','password123'));driver.find_element(By.ID,'submit-button').click()
  wait.until(EC.presence_of_element_located((By.ID,'schedule-page')));wait.until(lambda d:d.find_element(By.ID,'schedule-page').get_attribute('data-loading')=='false')
+ time.sleep(1)
  summary={'candidates':[],'booked':0,'waitlisted':0,'already_reserved':0,'full':0,'failed':0,'read_only':not book}
  cards=driver.find_elements(By.CSS_SELECTOR,'[id^="class-card-"]');ids=[c.get_attribute('data-class-id') for c in cards]
  for ident in ids:
@@ -28,7 +29,7 @@ def plan(driver,base='https://appbrewery.github.io/gym/',book=False,waitlist=Fal
    if current.get_attribute('data-user-booked')=='true' or current.get_attribute('data-user-waitlisted')=='true':completed=True;break
    button=driver.find_element(By.ID,'book-button-'+ident)
    if not button.is_enabled():time.sleep(.25);continue
-   driver.execute_script("arguments[0].scrollIntoView({block:'center'})",button);button.click()
+   driver.execute_script("arguments[0].scrollIntoView({block:'center'})",button);driver.execute_script('arguments[0].click()',button)
    try:
     WebDriverWait(driver,8,ignored_exceptions=(StaleElementReferenceException,NoSuchElementException)).until(lambda d:card().get_attribute('data-user-booked')=='true' or card().get_attribute('data-user-waitlisted')=='true' or bool(d.find_elements(By.ID,'class-error-'+ident)))
     current=card()

@@ -1,0 +1,10 @@
+{
+  "id": "python-094-dinosaur-pilot",
+  "day": 94,
+  "title": "Dinosaur Pilot",
+  "description": "Pixel-based automation of the actual built-in Chrome dinosaur game.",
+  "tests_passed": true,
+  "browser_verified": false,
+  "source_folder": "Projects/python-094-dinosaur-pilot",
+  "live_service_verified": false
+}

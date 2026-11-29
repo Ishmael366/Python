@@ -1,0 +1,1 @@
+Independently authored controller. Chrome dinosaur artwork and game code remain with their original rights holders; no game assets or source are copied into this repository.
