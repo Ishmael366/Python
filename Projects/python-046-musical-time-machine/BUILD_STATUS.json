@@ -1,0 +1,9 @@
+{
+  "id": "python-046-musical-time-machine",
+  "day": 46,
+  "title": "Time Machine",
+  "description": "A dated chart scraper and Spotify playlist builder with a preview-first workflow, OAuth authorization-code PKCE, track matching, deduplication, unmatched-song reporting and explicit private playlist creation. It uses the current /me/playlists and /items API endpoints; Spotify developer-account eligibility and chart access remain external requirements.",
+  "tests_passed": true,
+  "live_service_verified": false,
+  "source_folder": "Projects/python-046-musical-time-machine"
+}

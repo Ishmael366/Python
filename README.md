@@ -43,6 +43,7 @@ Each independent folder has its own run instructions and verification status. A 
 - [Fare Finder](Projects/python-039-flight-deals/) — [Run instructions](Projects/python-039-flight-deals/README.md)
 - [Flight Club](Projects/python-040-flight-club/) — [Run instructions](Projects/python-040-flight-club/README.md)
 - [Story Shelf](Projects/python-045-story-parser/) — [Run instructions](Projects/python-045-story-parser/README.md)
+- [Time Machine](Projects/python-046-musical-time-machine/) — [Run instructions](Projects/python-046-musical-time-machine/README.md)
 - [Price Watch](Projects/python-047-price-watch/) — [Run instructions](Projects/python-047-price-watch/README.md)
 - [Cookie Strategist](Projects/python-048-cookie-bot/) — [Run instructions](Projects/python-048-cookie-bot/README.md)
 - [Class Planner](Projects/python-049-gym-planner/) — [Run instructions](Projects/python-049-gym-planner/README.md)

@@ -60,5 +60,18 @@ def create_app(test_config=None):
  def api_items():
   with engine.connect() as c:rows=[dict(x) for x in c.execute(select(items).order_by(items.c.id)).mappings()]
   return jsonify(rows)
+ @app.route('/discover',methods=['GET','POST'])
+ def discover():
+  from movie_api import search,details
+  error='';results=[];query=request.values.get('q','')
+  try:
+   if request.method=='POST':
+    values=validated(details(request.form.get('movie_id',''),app.config.get('MOVIE_FETCH',__import__('movie_api').fetch)))
+    with engine.begin() as c:c.execute(insert(items).values(**values))
+    return redirect(url_for('index'))
+   if query:results=search(query,app.config.get('MOVIE_FETCH',__import__('movie_api').fetch))
+  except ValueError as e:error=str(e)
+  except Exception:error='Movie service is unavailable. Please try later.'
+  return render_template('discover.html',cfg=CONFIG,results=results,error=error,query=query),400 if error else 200
  return app
 if __name__=='__main__':create_app().run(host='127.0.0.1',debug=False)
