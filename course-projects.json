@@ -170,20 +170,20 @@
   },
   {
     "day": 19,
-    "title": "Turtle Race",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
-    "id": "python-019-turtle-race",
-    "source_folder": "Projects/python-019-turtle-race",
-    "course_complete": false
-  },
-  {
-    "day": 19,
     "title": "Sketch Pad",
     "model_tests_passed": true,
     "gui_visually_tested": false,
     "id": "python-019-sketch-pad",
     "source_folder": "Projects/python-019-sketch-pad",
+    "course_complete": false
+  },
+  {
+    "day": 19,
+    "title": "Turtle Race",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "id": "python-019-turtle-race",
+    "source_folder": "Projects/python-019-turtle-race",
     "course_complete": false
   },
   {
@@ -266,59 +266,12 @@
     "course_complete": false
   },
   {
-    "id": "python-034-quiz-window",
-    "title": "True or False",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
-    "source_folder": "Projects/python-034-quiz-window",
-    "course_complete": false
-  },
-  {
-    "id": "python-082-morse-code",
-    "title": "Morse Code",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
-    "source_folder": "Projects/python-082-morse-code",
-    "course_complete": false
-  },
-  {
-    "id": "python-084-tic-tac-toe",
-    "title": "Tic Tac Toe",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
-    "source_folder": "Projects/python-084-tic-tac-toe",
-    "course_complete": false
-  },
-  {
-    "id": "python-085-image-watermark",
-    "title": "Image Signature",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
-    "source_folder": "Projects/python-085-image-watermark",
-    "course_complete": false
-  },
-  {
-    "id": "python-086-typing-speed",
-    "title": "Type Sprint",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
-    "source_folder": "Projects/python-086-typing-speed",
-    "course_complete": false
-  },
-  {
-    "id": "python-092-image-palette",
-    "title": "Colour Pocket",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
-    "source_folder": "Projects/python-092-image-palette",
-    "course_complete": false
-  },
-  {
-    "id": "python-098-duplicate-audit",
-    "title": "Duplicate Audit",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
-    "source_folder": "Projects/python-098-duplicate-audit",
+    "id": "python-032-birthday-planner",
+    "title": "Birthday Post",
+    "behavior_tests_passed": true,
+    "browser_tested": false,
+    "external_services_tested": false,
+    "source_folder": "Projects/python-032-birthday-planner",
     "course_complete": false
   },
   {
@@ -330,37 +283,60 @@
     "course_complete": false
   },
   {
-    "id": "python-087-breakout",
-    "title": "Brick Breaker",
+    "id": "python-034-quiz-window",
+    "title": "True or False",
     "model_tests_passed": true,
     "gui_visually_tested": false,
-    "source_folder": "Projects/python-087-breakout",
+    "source_folder": "Projects/python-034-quiz-window",
     "course_complete": false
   },
   {
-    "id": "python-095-space-invaders",
-    "title": "Star Patrol",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
-    "source_folder": "Projects/python-095-space-invaders",
-    "course_complete": false
-  },
-  {
-    "id": "python-090-disappearing-writer",
-    "title": "Keep Writing",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
-    "source_folder": "Projects/python-090-disappearing-writer",
-    "course_complete": false
-  },
-  {
-    "id": "python-032-birthday-planner",
-    "title": "Birthday Post",
+    "id": "python-035-weather-alert",
+    "title": "Rain Watch",
     "behavior_tests_passed": true,
-    "browser_tested": false,
-    "external_services_tested": false,
-    "source_folder": "Projects/python-032-birthday-planner",
-    "course_complete": false
+    "fixture_integration_passed": true,
+    "live_service_verified": false,
+    "source_folder": "Projects/python-035-weather-alert"
+  },
+  {
+    "id": "python-036-stock-alert",
+    "title": "Market Signal",
+    "behavior_tests_passed": true,
+    "fixture_integration_passed": true,
+    "live_service_verified": false,
+    "source_folder": "Projects/python-036-stock-alert"
+  },
+  {
+    "id": "python-037-habit-tracker",
+    "title": "Pixel Habit",
+    "behavior_tests_passed": true,
+    "fixture_integration_passed": true,
+    "live_service_verified": false,
+    "source_folder": "Projects/python-037-habit-tracker"
+  },
+  {
+    "id": "python-038-workout-tracker",
+    "title": "Motion Log",
+    "behavior_tests_passed": true,
+    "fixture_integration_passed": true,
+    "live_service_verified": false,
+    "source_folder": "Projects/python-038-workout-tracker"
+  },
+  {
+    "id": "python-039-flight-deals",
+    "title": "Fare Finder",
+    "behavior_tests_passed": true,
+    "fixture_integration_passed": true,
+    "live_service_verified": false,
+    "source_folder": "Projects/python-039-flight-deals"
+  },
+  {
+    "id": "python-040-flight-club",
+    "title": "Flight Club",
+    "behavior_tests_passed": true,
+    "fixture_integration_passed": true,
+    "live_service_verified": false,
+    "source_folder": "Projects/python-040-flight-club"
   },
   {
     "id": "python-045-story-parser",
@@ -414,11 +390,99 @@
     "course_complete": false
   },
   {
+    "id": "python-066-cafe-api",
+    "title": "Cafe Atlas API",
+    "status": "implementation_written_compile_passed",
+    "remote_tests_pending": true,
+    "source_folder": "Projects/python-066-cafe-api",
+    "live_service_verified": false
+  },
+  {
+    "id": "python-069-member-journal",
+    "title": "Commonplace",
+    "status": "implementation_written_compile_passed",
+    "remote_tests_pending": true,
+    "source_folder": "Projects/python-069-member-journal",
+    "live_service_verified": false
+  },
+  {
+    "id": "python-082-morse-code",
+    "title": "Morse Code",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "Projects/python-082-morse-code",
+    "course_complete": false
+  },
+  {
+    "id": "python-084-tic-tac-toe",
+    "title": "Tic Tac Toe",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "Projects/python-084-tic-tac-toe",
+    "course_complete": false
+  },
+  {
+    "id": "python-085-image-watermark",
+    "title": "Image Signature",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "Projects/python-085-image-watermark",
+    "course_complete": false
+  },
+  {
+    "id": "python-086-typing-speed",
+    "title": "Type Sprint",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "Projects/python-086-typing-speed",
+    "course_complete": false
+  },
+  {
+    "id": "python-087-breakout",
+    "title": "Brick Breaker",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "Projects/python-087-breakout",
+    "course_complete": false
+  },
+  {
     "id": "python-089-task-board",
     "title": "Next Step",
     "behavior_tests_passed": true,
     "browser_tested": false,
     "source_folder": "Projects/python-089-task-board",
+    "course_complete": false
+  },
+  {
+    "id": "python-090-disappearing-writer",
+    "title": "Keep Writing",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "Projects/python-090-disappearing-writer",
+    "course_complete": false
+  },
+  {
+    "id": "python-092-image-palette",
+    "title": "Colour Pocket",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "Projects/python-092-image-palette",
+    "course_complete": false
+  },
+  {
+    "id": "python-095-space-invaders",
+    "title": "Star Patrol",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "Projects/python-095-space-invaders",
+    "course_complete": false
+  },
+  {
+    "id": "python-098-duplicate-audit",
+    "title": "Duplicate Audit",
+    "model_tests_passed": true,
+    "gui_visually_tested": false,
+    "source_folder": "Projects/python-098-duplicate-audit",
     "course_complete": false
   }
 ]

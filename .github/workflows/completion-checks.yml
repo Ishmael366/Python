@@ -1,0 +1,40 @@
+name: Completion project checks
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/completion-checks.yml'
+      - 'Projects/python-035-weather-alert/**'
+      - 'Projects/python-036-stock-alert/**'
+      - 'Projects/python-037-habit-tracker/**'
+      - 'Projects/python-038-workout-tracker/**'
+      - 'Projects/python-039-flight-deals/**'
+      - 'Projects/python-040-flight-club/**'
+      - 'Projects/python-069-member-journal/**'
+      - 'Projects/python-066-cafe-api/**'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install test dependencies on the runner
+        run: python -m pip install -r Projects/python-069-member-journal/requirements.txt
+      - name: Run the new project suites separately
+        run: |
+          python - <<'PYTEST'
+          import subprocess,sys
+          projects=['python-035-weather-alert', 'python-036-stock-alert', 'python-037-habit-tracker', 'python-038-workout-tracker', 'python-039-flight-deals', 'python-040-flight-club', 'python-069-member-journal', 'python-066-cafe-api']
+          failed=[]
+          for project in projects:
+              print('::group::'+project,flush=True)
+              result=subprocess.run([sys.executable,'-B','-m','unittest','-v'],cwd='Projects/'+project)
+              print('::endgroup::',flush=True)
+              if result.returncode:failed.append(project)
+          if failed:raise SystemExit('Failed: '+', '.join(failed))
+          PYTEST

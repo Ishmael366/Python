@@ -1,0 +1,8 @@
+{
+  "id": "python-037-habit-tracker",
+  "title": "Pixel Habit",
+  "behavior_tests_passed": true,
+  "fixture_integration_passed": true,
+  "live_service_verified": false,
+  "source_folder": "Projects/python-037-habit-tracker"
+}
