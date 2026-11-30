@@ -1,8 +1,11 @@
 {
   "id": "python-036-stock-alert",
   "title": "Market Signal",
-  "behavior_tests_passed": true,
-  "fixture_integration_passed": true,
   "live_service_verified": false,
-  "source_folder": "Projects/python-036-stock-alert"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46321378264",
+  "tests_passed": true,
+  "description": "Market Signal links a substantial change in a selected stock\u2019s latest trading closes with a focused set of related headlines. It uses the latest available trading days instead of assuming yesterday was a market day, compares the movement with a configurable threshold, and requests news only when that threshold is reached. The output can be reviewed locally or sent through an explicitly enabled notification channel. It reports observations and headlines rather than predicting future prices.",
+  "source_folder": "Projects/python-036-stock-alert",
+  "status": "source_published"
 }

@@ -1,8 +1,7 @@
 {
   "id": "python-033-iss-observer",
   "title": "Station Watch",
-  "model_tests_passed": true,
-  "gui_visually_tested": false,
   "source_folder": "Projects/python-033-iss-observer",
-  "course_complete": false
+  "status": "source_published",
+  "live_service_verified": false
 }

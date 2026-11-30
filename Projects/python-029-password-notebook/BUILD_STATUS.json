@@ -1,8 +1,7 @@
 {
   "id": "python-029-password-notebook",
   "title": "Password Notebook",
-  "model_tests_passed": true,
-  "gui_visually_tested": false,
   "source_folder": "Projects/python-029-password-notebook",
-  "course_complete": false
+  "status": "source_published",
+  "live_service_verified": false
 }

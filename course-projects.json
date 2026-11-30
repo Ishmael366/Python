@@ -4,223 +4,216 @@
     "title": "Band Name Generator",
     "tests_passed": true,
     "editor_or_external_service_tested": false,
-    "cli_smoke_passed": true,
     "id": "python-001-band-name",
     "source_folder": "Projects/python-001-band-name",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 2,
     "title": "Tip Calculator",
     "tests_passed": true,
     "editor_or_external_service_tested": false,
-    "cli_smoke_passed": true,
     "id": "python-002-tip-splitter",
     "source_folder": "Projects/python-002-tip-splitter",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 3,
     "title": "Treasure Island",
     "tests_passed": true,
     "editor_or_external_service_tested": false,
-    "cli_smoke_passed": true,
     "id": "python-003-treasure-island",
     "source_folder": "Projects/python-003-treasure-island",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 4,
     "title": "Rock Paper Scissors",
     "tests_passed": true,
     "editor_or_external_service_tested": false,
-    "cli_smoke_passed": true,
     "id": "python-004-rock-paper-scissors",
     "source_folder": "Projects/python-004-rock-paper-scissors",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 5,
     "title": "Password Generator",
     "tests_passed": true,
     "editor_or_external_service_tested": false,
-    "cli_smoke_passed": true,
     "id": "python-005-password-generator",
     "source_folder": "Projects/python-005-password-generator",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 6,
     "title": "Maze Navigator",
     "tests_passed": true,
     "editor_or_external_service_tested": false,
-    "cli_smoke_passed": true,
     "id": "python-006-maze-navigator",
     "source_folder": "Projects/python-006-maze-navigator",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 7,
     "title": "Hangman",
     "tests_passed": true,
     "editor_or_external_service_tested": false,
-    "cli_smoke_passed": true,
     "id": "python-007-hangman",
     "source_folder": "Projects/python-007-hangman",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 8,
     "title": "Caesar Cipher",
     "tests_passed": true,
     "editor_or_external_service_tested": false,
-    "cli_smoke_passed": true,
     "id": "python-008-caesar-cipher",
     "source_folder": "Projects/python-008-caesar-cipher",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 9,
     "title": "Secret Auction",
     "tests_passed": true,
     "editor_or_external_service_tested": false,
-    "cli_smoke_passed": true,
     "id": "python-009-secret-auction",
     "source_folder": "Projects/python-009-secret-auction",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 10,
     "title": "Calculator",
     "tests_passed": true,
     "editor_or_external_service_tested": false,
-    "cli_smoke_passed": true,
     "id": "python-010-calculator",
     "source_folder": "Projects/python-010-calculator",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 11,
     "title": "Blackjack",
     "tests_passed": true,
     "editor_or_external_service_tested": false,
-    "cli_smoke_passed": true,
     "id": "python-011-blackjack",
     "source_folder": "Projects/python-011-blackjack",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 12,
     "title": "Number Guessing",
     "tests_passed": true,
     "editor_or_external_service_tested": false,
-    "cli_smoke_passed": true,
     "id": "python-012-number-guessing",
     "source_folder": "Projects/python-012-number-guessing",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 14,
     "title": "Higher Lower",
     "tests_passed": true,
     "editor_or_external_service_tested": false,
-    "cli_smoke_passed": true,
     "id": "python-014-higher-lower",
     "source_folder": "Projects/python-014-higher-lower",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 15,
     "title": "Coffee Machine",
     "tests_passed": true,
     "editor_or_external_service_tested": false,
-    "cli_smoke_passed": true,
     "id": "python-015-coffee-machine",
     "source_folder": "Projects/python-015-coffee-machine",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 16,
     "title": "Coffee Machine OOP",
     "tests_passed": true,
     "editor_or_external_service_tested": false,
-    "cli_smoke_passed": true,
     "id": "python-016-coffee-machine-oop",
     "source_folder": "Projects/python-016-coffee-machine-oop",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 17,
     "title": "Quiz Game",
     "tests_passed": true,
     "editor_or_external_service_tested": false,
-    "cli_smoke_passed": true,
     "id": "python-017-quiz-game",
     "source_folder": "Projects/python-017-quiz-game",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 18,
     "title": "Dot Field",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "id": "python-018-dot-field",
     "source_folder": "Projects/python-018-dot-field",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 19,
     "title": "Sketch Pad",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "id": "python-019-sketch-pad",
     "source_folder": "Projects/python-019-sketch-pad",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 19,
     "title": "Turtle Race",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "id": "python-019-turtle-race",
     "source_folder": "Projects/python-019-turtle-race",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 20,
     "title": "Snake",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "id": "python-020-snake",
     "source_folder": "Projects/python-020-snake",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 22,
     "title": "Pong",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "id": "python-022-pong",
     "source_folder": "Projects/python-022-pong",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 23,
     "title": "Turtle Crossing",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "id": "python-023-turtle-crossing",
     "source_folder": "Projects/python-023-turtle-crossing",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 24,
     "title": "Mail Merge",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "id": "python-024-mail-merge",
     "source_folder": "Projects/python-024-mail-merge",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-025-state-atlas",
@@ -229,131 +222,147 @@
     "description": "A 50-state geography quiz backed by a Pandas CSV. An original labeled tile cartogram places each correct answer, tracks the score without duplicates, and exports missed states for later practice. Alaska and Hawaii use inset positions; the cartogram is schematic rather than a geographic boundary map.",
     "tests_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-025-state-atlas"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46325357228",
+    "source_folder": "Projects/python-025-state-atlas",
+    "status": "source_published"
   },
   {
     "day": 26,
     "title": "Phonetic Alphabet",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "id": "python-026-phonetic-alphabet",
     "source_folder": "Projects/python-026-phonetic-alphabet",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 27,
     "title": "Distance Converter",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "id": "python-027-distance-converter",
     "source_folder": "Projects/python-027-distance-converter",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "day": 28,
     "title": "Focus Timer",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "id": "python-028-focus-timer",
     "source_folder": "Projects/python-028-focus-timer",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-029-password-notebook",
     "title": "Password Notebook",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "source_folder": "Projects/python-029-password-notebook",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-031-flashcards",
     "title": "Word Window",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "source_folder": "Projects/python-031-flashcards",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-032-birthday-planner",
-    "day": 32,
     "title": "Birthday Planner",
+    "day": 32,
     "tests_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-032-birthday-planner"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46324333951",
+    "source_folder": "Projects/python-032-birthday-planner",
+    "status": "source_published"
   },
   {
     "id": "python-033-iss-observer",
     "title": "Station Watch",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "source_folder": "Projects/python-033-iss-observer",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-034-quiz-window",
     "title": "True or False",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "source_folder": "Projects/python-034-quiz-window",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-035-weather-alert",
     "title": "Rain Watch",
-    "behavior_tests_passed": true,
-    "fixture_integration_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-035-weather-alert"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46321378264",
+    "tests_passed": true,
+    "description": "Rain Watch turns a location into a short, actionable forecast check. It inspects the next twelve hours of three-hour forecast entries and identifies conditions that indicate precipitation. The normal run reports the result without sending anything. Once the owner supplies their own provider settings, the same result can be delivered as an explicitly requested text message. The application is a one-shot command, so it does not silently install a background schedule.",
+    "source_folder": "Projects/python-035-weather-alert",
+    "status": "source_published"
   },
   {
     "id": "python-036-stock-alert",
     "title": "Market Signal",
-    "behavior_tests_passed": true,
-    "fixture_integration_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-036-stock-alert"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46321378264",
+    "tests_passed": true,
+    "description": "Market Signal links a substantial change in a selected stock\u2019s latest trading closes with a focused set of related headlines. It uses the latest available trading days instead of assuming yesterday was a market day, compares the movement with a configurable threshold, and requests news only when that threshold is reached. The output can be reviewed locally or sent through an explicitly enabled notification channel. It reports observations and headlines rather than predicting future prices.",
+    "source_folder": "Projects/python-036-stock-alert",
+    "status": "source_published"
   },
   {
     "id": "python-037-habit-tracker",
-    "day": 37,
     "title": "Pixel Habit",
-    "tests_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-037-habit-tracker"
+    "day": 37,
+    "tests_passed": true,
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326270819",
+    "description": "Pixel Habit provides the setup and daily-record workflow for a visual habit graph. The owner chooses a graph name and measurement unit, then adds quantities against calendar dates as the habit develops. Existing measurements can be corrected or removed without rebuilding the graph. Preview mode makes the intended operation visible before any account change, while the configured write mode sends the validated operation to the real service.",
+    "source_folder": "Projects/python-037-habit-tracker",
+    "status": "source_published"
   },
   {
     "id": "python-038-workout-tracker",
     "title": "Motion Log",
-    "behavior_tests_passed": true,
-    "fixture_integration_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-038-workout-tracker"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46321378264",
+    "tests_passed": true,
+    "description": "Motion Log reduces the repeated data entry involved in keeping an exercise record. A sentence describing a session is translated by the exercise service into structured activities, durations and estimated calories. Those results can then become dated spreadsheet rows for later review. The application keeps interpretation separate from saving: spreadsheet changes require an explicit write option, and account settings belong to the person running the program.",
+    "source_folder": "Projects/python-038-workout-tracker",
+    "status": "source_published"
   },
   {
     "id": "python-039-flight-deals",
     "title": "Fare Finder",
-    "behavior_tests_passed": true,
-    "fixture_integration_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-039-flight-deals"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46321378264",
+    "tests_passed": true,
+    "description": "Fare Finder begins with a list of destinations and their desired prices. It searches the flight service, considers direct options before a connection fallback, and compares the cheapest available result with the stored target. A qualifying result becomes a concise deal record that can be reviewed or passed to the optional notification channel. Search availability and prices come from the real provider response; fixtures test the selection logic without pretending to be live fares.",
+    "source_folder": "Projects/python-039-flight-deals",
+    "status": "source_published"
   },
   {
     "id": "python-040-flight-club",
     "title": "Flight Club",
-    "behavior_tests_passed": true,
-    "fixture_integration_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-040-flight-club"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46321378264",
+    "tests_passed": true,
+    "description": "Flight Club extends destination-based deal searching into a subscriber notification workflow. It combines the flight lookup with a separate subscriber list, validates and deduplicates the addresses, and prepares individual messages for qualifying deals. The default run remains a review of intended delivery. An explicitly enabled SMTP connection can send the messages once the owner configures their own accounts. Subscriber addresses are not embedded in the source.",
+    "source_folder": "Projects/python-040-flight-club",
+    "status": "source_published"
   },
   {
     "id": "python-045-story-parser",
     "title": "Story Shelf",
-    "behavior_tests_passed": true,
-    "browser_tested": false,
-    "external_services_tested": false,
     "source_folder": "Projects/python-045-story-parser",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-046-musical-time-machine",
@@ -362,7 +371,10 @@
     "description": "A dated chart scraper and Spotify playlist builder with a preview-first workflow, OAuth authorization-code PKCE, track matching, deduplication, unmatched-song reporting and explicit private playlist creation. It uses the current /me/playlists and /items API endpoints; Spotify developer-account eligibility and chart access remain external requirements.",
     "tests_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-046-musical-time-machine"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46325289737",
+    "source_folder": "Projects/python-046-musical-time-machine",
+    "status": "source_published"
   },
   {
     "id": "python-047-price-watch",
@@ -371,24 +383,33 @@
     "description": "An HTTPS product-price monitor that extracts structured Product offers or visible price markup, compares exact decimal prices with a threshold, and prepares a price-drop email. Optional SMTP delivery is explicit; blocked or ambiguous product pages fail clearly. The program does not bypass bot protection.",
     "tests_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-047-price-watch"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46324333951",
+    "source_folder": "Projects/python-047-price-watch",
+    "status": "source_published"
   },
   {
     "id": "python-048-cookie-bot",
     "title": "Cookie Strategist",
-    "status": "implementation_written_compile_passed",
-    "live_browser_verified": false,
-    "model_tests_passed": true,
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326375258",
+    "tests_passed": true,
+    "description": "Cookie Strategist is a controller for the actual course practice cookie game. It observes the live cookie counter and upgrade controls, clicks for a bounded period and periodically considers the available purchases. The aim is to demonstrate how browser automation can combine repeated input with decisions based on changing page state. The run has explicit timing limits, uses a separate browser session, and leaves payment and donation controls alone.",
+    "browser_verified": true,
     "source_folder": "Projects/python-048-cookie-bot",
+    "status": "source_published",
     "live_service_verified": false
   },
   {
     "id": "python-049-gym-planner",
     "title": "Class Planner",
-    "status": "implementation_written_compile_passed",
-    "live_browser_verified": false,
-    "model_tests_passed": true,
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326375258",
+    "tests_passed": true,
+    "description": "Class Planner turns the practice gym\u2019s weekly schedule into a focused reservation routine. It identifies the requested days and time, recognises existing reservations, and can handle an enabled waitlist when a class is full. After an explicitly requested booking run, it checks the reservations page and supports a repeat run without creating duplicates. This targets the course\u2019s browser-local dummy database, so its verification changes no real appointments or shared account records.",
+    "browser_verified": true,
     "source_folder": "Projects/python-049-gym-planner",
+    "status": "source_published",
     "live_service_verified": false
   },
   {
@@ -398,16 +419,17 @@
     "description": "A rental-listing scraper and CSV exporter with deduplication, URL resolution, and an optional Selenium form-entry adapter. It targets the published practice Zillow clone by default. Form submission requires an explicit flag and your own editable form; no third-party forms are submitted during tests.",
     "tests_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-053-rental-collector"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46324333951",
+    "source_folder": "Projects/python-053-rental-collector",
+    "status": "source_published"
   },
   {
     "id": "python-055-number-web",
     "title": "Guesswork",
-    "behavior_tests_passed": true,
-    "browser_tested": false,
-    "external_services_tested": false,
     "source_folder": "Projects/python-055-number-web",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-056-studio-card",
@@ -416,16 +438,18 @@
     "description": "A responsive personal name-card website served through Flask and Jinja. It introduces Daniel Nguyen, links directly to the existing portfolio and GitHub profile, and uses a reusable page template with an original CSS monogram. The website provides the actual small Flask build rather than a screenshot-only page.",
     "tests_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-056-studio-card"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326270819",
+    "browser_ui_capture_verified": true,
+    "source_folder": "Projects/python-056-studio-card",
+    "status": "source_published"
   },
   {
     "id": "python-057-journal-web",
     "title": "Open Journal",
-    "behavior_tests_passed": true,
-    "browser_tested": false,
-    "external_services_tested": false,
     "source_folder": "Projects/python-057-journal-web",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-060-contact-desk",
@@ -434,47 +458,64 @@
     "description": "A Flask contact page with a validated POST form, CSRF protection, rate limiting and authenticated STARTTLS email delivery. Recipient and SMTP settings stay server-side. Without configured delivery the page clearly reports that no message was sent.",
     "tests_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-060-contact-desk"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46325357228",
+    "browser_ui_capture_verified": true,
+    "source_folder": "Projects/python-060-contact-desk",
+    "status": "source_published"
   },
   {
     "id": "python-062-cafe-directory",
-    "day": 62,
     "title": "Cafe Compass",
-    "status": "wtforms_csv_verification_pending",
-    "tests_passed": false,
+    "day": 62,
+    "tests_passed": true,
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326270819",
+    "browser_ui_capture_verified": true,
     "source_folder": "Projects/python-062-cafe-directory",
+    "status": "source_published",
     "live_service_verified": false
   },
   {
     "id": "python-063-bookshelf",
     "title": "My Bookshelf",
-    "behavior_tests_passed": true,
-    "browser_tested": false,
     "source_folder": "Projects/python-063-bookshelf",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-064-movie-library",
-    "day": 64,
     "title": "Picture House",
+    "day": 64,
     "tests_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-064-movie-library"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46325289737",
+    "browser_ui_capture_verified": true,
+    "source_folder": "Projects/python-064-movie-library",
+    "status": "source_published"
   },
   {
     "id": "python-066-cafe-api",
     "title": "Cafe Atlas API",
-    "status": "implementation_written_compile_passed",
-    "remote_tests_pending": true,
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46321378264",
+    "tests_passed": true,
+    "description": "Cafe Atlas API is a reusable data service for applications that need to discover and maintain cafe records. A client can browse the collection, find a location match or request a random suggestion, then use separately protected operations to create, revise or remove a record. Its route behavior distinguishes a complete replacement from a partial edit. Validation and persistent storage keep malformed requests from silently becoming saved directory entries.",
     "source_folder": "Projects/python-066-cafe-api",
+    "status": "source_published",
     "live_service_verified": false
   },
   {
     "id": "python-069-member-journal",
     "title": "Commonplace",
-    "status": "implementation_written_compile_passed",
-    "remote_tests_pending": true,
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46321378264",
+    "tests_passed": true,
+    "description": "Commonplace brings a readable journal and a small member community into one application. Visitors can browse the published stories, members can register and contribute comments, and the configured editor maintains the post collection. The interface separates these roles so signing in does not grant editorial control. Records and relationships survive a restart, while validation, protected forms and account handling support the complete publishing flow. The final source combines the successive forms, blog and authentication stages in one maintained build.",
+    "browser_ui_capture_verified": true,
     "source_folder": "Projects/python-069-member-journal",
+    "status": "source_published",
     "live_service_verified": false
   },
   {
@@ -482,12 +523,13 @@
     "day": 72,
     "title": "Major Outlook",
     "description": "A Pandas exploration of starting and mid-career salary distributions by college major. It cleans currency fields, compares earning potential and percentile spread, ranks majors and groups results by academic field. Original course salary data must be supplied; no salary findings are invented.",
-    "status": "analysis_implemented_awaiting_original_dataset",
     "tests_passed": false,
     "real_data_analysis_verified": false,
     "data_required": true,
     "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326314402",
     "source_folder": "Projects/python-072-major-outlook",
+    "status": "analysis_source_verified_original_dataset_required",
     "live_service_verified": false
   },
   {
@@ -495,12 +537,13 @@
     "day": 73,
     "title": "Language Trends",
     "description": "A monthly programming-language discussion analysis using Pandas pivots and Matplotlib. It validates timestamps and post counts, combines repeated tag-month records, aligns the series, compares cumulative activity and plots rolling trends. A chart describes discussion counts rather than language quality or developer-market share.",
-    "status": "analysis_implemented_awaiting_original_dataset",
     "tests_passed": false,
     "real_data_analysis_verified": false,
     "data_required": true,
     "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326314402",
     "source_folder": "Projects/python-073-language-trends",
+    "status": "analysis_source_verified_original_dataset_required",
     "live_service_verified": false
   },
   {
@@ -508,12 +551,13 @@
     "day": 74,
     "title": "Brick Archive",
     "description": "A relational LEGO dataset exploration joining sets, themes and colour definitions. It identifies early and large sets, tracks release counts and parts over time, compares theme output and analyses transparent colours. The three course CSV tables are required and joins validate foreign-key cardinality.",
-    "status": "analysis_implemented_awaiting_original_dataset",
     "tests_passed": false,
     "real_data_analysis_verified": false,
     "data_required": true,
     "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326314402",
     "source_folder": "Projects/python-074-brick-archive",
+    "status": "analysis_source_verified_original_dataset_required",
     "live_service_verified": false
   },
   {
@@ -521,12 +565,13 @@
     "day": 75,
     "title": "Search & Signals",
     "description": "A time-series comparison of search interest, Tesla prices, Bitcoin prices and unemployment. Daily prices are resampled to monthly means, date axes are aligned, and three dual-axis panels expose changes in scale and time. Correlations are descriptive and do not establish causality or investment value.",
-    "status": "analysis_implemented_awaiting_original_dataset",
     "tests_passed": false,
     "real_data_analysis_verified": false,
     "data_required": true,
     "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326314402",
     "source_folder": "Projects/python-075-search-and-markets",
+    "status": "analysis_source_verified_original_dataset_required",
     "live_service_verified": false
   },
   {
@@ -534,12 +579,13 @@
     "day": 76,
     "title": "App Market",
     "description": "An Android app-store analysis with explicit cleaning of currency, installation ranges and sizes. It compares categories, ratings, paid/free apps and multi-genre membership through interactive Plotly charts. Installation labels are lower bounds rather than exact downloads, and repeated app records are deduplicated.",
-    "status": "analysis_implemented_awaiting_original_dataset",
     "tests_passed": false,
     "real_data_analysis_verified": false,
     "data_required": true,
     "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326314402",
     "source_folder": "Projects/python-076-app-market",
+    "status": "analysis_source_verified_original_dataset_required",
     "live_service_verified": false
   },
   {
@@ -549,19 +595,23 @@
     "description": "A reproducible NumPy image and matrix exploration. It builds an original synthetic RGB field, demonstrates channel slicing, broadcasting, inversion, rotations and matrix products, and exports a labeled contact sheet plus numerical validation. Synthetic image data is clearly identified; no external dataset is needed.",
     "tests_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-077-array-studio"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46324333951",
+    "source_folder": "Projects/python-077-array-studio",
+    "status": "source_published"
   },
   {
     "id": "python-078-cinema-economics",
     "day": 78,
     "title": "Cinema Economics",
     "description": "A film-budget and revenue analysis with currency cleaning, release-date filtering, zero-revenue inspection, Seaborn visualisation and reproducible linear regression. It separates descriptive relationships from held-out prediction and records the limitations of reported revenue and missing values.",
-    "status": "analysis_implemented_awaiting_original_dataset",
     "tests_passed": false,
     "real_data_analysis_verified": false,
     "data_required": true,
     "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326314402",
     "source_folder": "Projects/python-078-cinema-economics",
+    "status": "analysis_source_verified_original_dataset_required",
     "live_service_verified": false
   },
   {
@@ -569,11 +619,12 @@
     "day": 79,
     "title": "Nobel Atlas",
     "description": "An award-recipient analysis using the official Nobel Prize API. It compares categories, recorded gender, birth countries, approximate age at award and affiliation countries. Repeat winners and shared awards are counted explicitly; organisations are separated from individual-age calculations.",
-    "status": "real_data_verification_pending",
-    "tests_passed": false,
-    "real_data_analysis_verified": false,
-    "data_source": "https://api.nobelprize.org/2.1/laureates \u00b7 Nobel Prize open data, CC0",
+    "tests_passed": true,
+    "real_data_analysis_verified": true,
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326314402",
     "source_folder": "Projects/python-079-nobel-atlas",
+    "status": "source_published",
     "live_service_verified": false
   },
   {
@@ -581,11 +632,12 @@
     "day": 80,
     "title": "The Handwashing Record",
     "description": "A historical statistical analysis of the Vienna maternity records transcribed in HistData. It compares clinic mortality, monthly distributions before and after the 1847 handwashing intervention, bootstrap differences and a Welch t-test, with an explicit transition month and observational-data limitations.",
-    "status": "real_data_verification_pending",
-    "tests_passed": false,
-    "real_data_analysis_verified": false,
-    "data_source": "Semmelweis (1861), transcribed by HistData: https://github.com/friendly/HistData \u00b7 package GPL-2 or later; historical source tables public domain",
+    "tests_passed": true,
+    "real_data_analysis_verified": true,
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326314402",
     "source_folder": "Projects/python-080-handwashing-record",
+    "status": "source_published",
     "live_service_verified": false
   },
   {
@@ -593,86 +645,82 @@
     "day": 81,
     "title": "Housing Lens",
     "description": "A reproducible housing-regression pipeline with a held-out test set, train-only imputation and scaling, cross-validation, baseline comparison, residual inspection and downloadable predictions. It requires the original course housing CSV and makes no claim about current home values.",
-    "status": "analysis_implemented_awaiting_original_dataset",
     "tests_passed": false,
     "real_data_analysis_verified": false,
     "data_required": true,
     "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326314402",
     "source_folder": "Projects/python-081-housing-model",
+    "status": "analysis_source_verified_original_dataset_required",
     "live_service_verified": false
   },
   {
     "id": "python-082-morse-code",
     "title": "Morse Code",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "source_folder": "Projects/python-082-morse-code",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-084-tic-tac-toe",
     "title": "Tic Tac Toe",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "source_folder": "Projects/python-084-tic-tac-toe",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-085-image-watermark",
     "title": "Image Signature",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "source_folder": "Projects/python-085-image-watermark",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-086-typing-speed",
     "title": "Type Sprint",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "source_folder": "Projects/python-086-typing-speed",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-087-breakout",
     "title": "Brick Breaker",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "source_folder": "Projects/python-087-breakout",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-089-task-board",
     "title": "Next Step",
-    "behavior_tests_passed": true,
-    "browser_tested": false,
     "source_folder": "Projects/python-089-task-board",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-090-disappearing-writer",
     "title": "Keep Writing",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "source_folder": "Projects/python-090-disappearing-writer",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-091-page-voice",
     "day": 91,
     "title": "Page Voice",
     "description": "An offline PDF-to-audiobook command-line tool. It extracts selected text-bearing pages with pypdf, normalizes whitespace, synthesizes a WAV through a locally installed eSpeak NG executable, and preserves existing outputs. Scanned PDFs require OCR first; encrypted files require an optional password. No document content is uploaded to a speech service.",
-    "tests_passed": false,
+    "tests_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-091-page-voice"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46325357228",
+    "source_folder": "Projects/python-091-page-voice",
+    "status": "source_published"
   },
   {
     "id": "python-092-image-palette",
     "title": "Colour Pocket",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "source_folder": "Projects/python-092-image-palette",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-093-link-observer",
@@ -681,25 +729,30 @@
     "description": "A custom website crawler that builds an auditable CSV of page titles, canonical URLs, and outgoing links. It respects robots.txt, limits traversal to one origin, bounds page count and response size, waits between requests, and avoids authenticated pages.",
     "tests_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-093-link-observer"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46324333951",
+    "source_folder": "Projects/python-093-link-observer",
+    "status": "source_published"
   },
   {
     "id": "python-094-dinosaur-pilot",
     "day": 94,
     "title": "Dinosaur Pilot",
-    "description": "Pixel-based automation of the actual built-in Chrome dinosaur game.",
+    "description": "Dinosaur Pilot demonstrates visual automation against Chrome\u2019s actual built-in game. It captures the game canvas, examines a bounded region ahead of the dinosaur for contrasting obstacle pixels, and sends jump keys with a cooldown. The controller has a fixed run limit and handles the browser\u2019s expected offline-page signal. It uses no replacement game or simulated gameplay. The simple detector is deliberately inspectable and does not promise survival against every speed or obstacle pattern.",
     "tests_passed": true,
-    "browser_verified": false,
+    "browser_verified": true,
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326375258",
     "source_folder": "Projects/python-094-dinosaur-pilot",
+    "status": "source_published",
     "live_service_verified": false
   },
   {
     "id": "python-095-space-invaders",
     "title": "Star Patrol",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "source_folder": "Projects/python-095-space-invaders",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-096-forecast-window",
@@ -708,35 +761,43 @@
     "description": "A Flask weather website using live Open-Meteo geocoding and forecasts. Server-side HTTPS requests resolve a city and retrieve daily temperatures, precipitation probabilities and weather codes. The interface distinguishes unavailable service data from genuine forecasts; it never substitutes fabricated readings.",
     "tests_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-096-forecast-window"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46324333951",
+    "browser_ui_capture_verified": true,
+    "source_folder": "Projects/python-096-forecast-window",
+    "status": "source_published"
   },
   {
     "id": "python-097-workshop-shop",
     "day": 97,
     "title": "Workshop Supply",
-    "description": "A catalog, cart, account and atomic stock-reservation shop with pay-on-collection checkout.",
+    "description": "Workshop Supply provides a complete small shopping journey: browse the catalogue, choose quantities, sign into an account and reserve an order. Checkout checks the current stock again, saves the selected product names and prices with the order, and reduces inventory in the same transaction. The customer can view their own order details while a configured administrator manages products. This version uses clearly stated payment on collection; it does not collect card data or label a reservation as a processed payment.",
     "tests_passed": true,
     "live_service_verified": false,
-    "source_folder": "Projects/python-097-workshop-shop"
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46325357228",
+    "browser_ui_capture_verified": true,
+    "source_folder": "Projects/python-097-workshop-shop",
+    "status": "source_published"
   },
   {
     "id": "python-098-duplicate-audit",
     "title": "Duplicate Audit",
-    "model_tests_passed": true,
-    "gui_visually_tested": false,
     "source_folder": "Projects/python-098-duplicate-audit",
-    "course_complete": false
+    "status": "source_published",
+    "live_service_verified": false
   },
   {
     "id": "python-099-orbit-ledger",
     "day": 99,
     "title": "Orbit Ledger",
     "description": "A space-race analysis built from the primary GCAT orbital launch log. Payload rows are deduplicated to launch attempts before comparing years, launch states, agencies and sites. Outcome codes remain visible and launch costs are not invented.",
-    "status": "real_data_verification_pending",
-    "tests_passed": false,
-    "real_data_analysis_verified": false,
-    "data_source": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT), orbital launch log \u00b7 https://planet4589.org/space/gcat/ \u00b7 CC BY",
+    "tests_passed": true,
+    "real_data_analysis_verified": true,
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326314402",
     "source_folder": "Projects/python-099-orbit-ledger",
+    "status": "source_published",
     "live_service_verified": false
   },
   {
@@ -744,11 +805,12 @@
     "day": 100,
     "title": "Civic Record",
     "description": "An auditable analysis of fatal police shootings in the United States. It examines annual recorded counts, state distribution, ages, recorded race and body-camera fields, while quantifying missing data. The report does not treat this shooting-specific dataset as all police-related deaths or infer population-adjusted risk without denominators.",
-    "status": "real_data_verification_pending",
-    "tests_passed": false,
-    "real_data_analysis_verified": false,
-    "data_source": "The Washington Post Fatal Force database v2 \u00b7 https://github.com/washingtonpost/data-police-shootings \u00b7 CC BY-NC-SA 4.0",
+    "tests_passed": true,
+    "real_data_analysis_verified": true,
+    "fixture_tests_passed": true,
+    "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326314402",
     "source_folder": "Projects/python-100-civic-record",
+    "status": "source_published",
     "live_service_verified": false
   }
 ]

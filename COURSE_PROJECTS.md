@@ -1,8 +1,10 @@
 # Python projects
 
-Each independent folder has its own run instructions and verification status. A source upload does not certify a live external account integration or entire course completion.
+80 independent source folders, each with its own entry point and local run instructions. Download this repository with Code → Download ZIP, then open the individual folder. No Mac-specific paths or private credentials are required in the source.
 
-## Project index
+Full course completion is not claimed. The latest verification and prerequisites are in each BUILD_STATUS.json, course-projects.json and [coverage notes](COURSE_COVERAGE.md). Source, fixture checks, real-browser verification and live account access are recorded separately.
+
+## Projects
 
 - [Band Name Generator](Projects/python-001-band-name/) — [Run instructions](Projects/python-001-band-name/README.md)
 - [Tip Calculator](Projects/python-002-tip-splitter/) — [Run instructions](Projects/python-002-tip-splitter/README.md)
@@ -85,4 +87,4 @@ Each independent folder has its own run instructions and verification status. A 
 - [Orbit Ledger](Projects/python-099-orbit-ledger/) — [Run instructions](Projects/python-099-orbit-ledger/README.md)
 - [Civic Record](Projects/python-100-civic-record/) — [Run instructions](Projects/python-100-civic-record/README.md)
 
-Download this repository with Code → Download ZIP, then open the individual project folder. Existing Pandas data and earlier notebooks are preserved. Keep credentials and private runtime data out of Git.
+Earlier data and notebooks in [Pandas](Pandas/) and [Projects](Projects/) are preserved.

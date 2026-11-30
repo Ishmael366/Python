@@ -1,8 +1,7 @@
 {
   "id": "python-090-disappearing-writer",
   "title": "Keep Writing",
-  "model_tests_passed": true,
-  "gui_visually_tested": false,
   "source_folder": "Projects/python-090-disappearing-writer",
-  "course_complete": false
+  "status": "source_published",
+  "live_service_verified": false
 }

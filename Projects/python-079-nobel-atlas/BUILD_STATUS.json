@@ -3,10 +3,11 @@
   "day": 79,
   "title": "Nobel Atlas",
   "description": "An award-recipient analysis using the official Nobel Prize API. It compares categories, recorded gender, birth countries, approximate age at award and affiliation countries. Repeat winners and shared awards are counted explicitly; organisations are separated from individual-age calculations.",
-  "status": "real_data_verification_pending",
-  "tests_passed": false,
-  "real_data_analysis_verified": false,
-  "data_source": "https://api.nobelprize.org/2.1/laureates \u00b7 Nobel Prize open data, CC0",
+  "tests_passed": true,
+  "real_data_analysis_verified": true,
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326314402",
   "source_folder": "Projects/python-079-nobel-atlas",
+  "status": "source_published",
   "live_service_verified": false
 }

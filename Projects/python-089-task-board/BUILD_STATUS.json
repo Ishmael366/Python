@@ -1,8 +1,7 @@
 {
   "id": "python-089-task-board",
   "title": "Next Step",
-  "behavior_tests_passed": true,
-  "browser_tested": false,
   "source_folder": "Projects/python-089-task-board",
-  "course_complete": false
+  "status": "source_published",
+  "live_service_verified": false
 }

@@ -2,9 +2,12 @@
   "id": "python-094-dinosaur-pilot",
   "day": 94,
   "title": "Dinosaur Pilot",
-  "description": "Pixel-based automation of the actual built-in Chrome dinosaur game.",
+  "description": "Dinosaur Pilot demonstrates visual automation against Chrome\u2019s actual built-in game. It captures the game canvas, examines a bounded region ahead of the dinosaur for contrasting obstacle pixels, and sends jump keys with a cooldown. The controller has a fixed run limit and handles the browser\u2019s expected offline-page signal. It uses no replacement game or simulated gameplay. The simple detector is deliberately inspectable and does not promise survival against every speed or obstacle pattern.",
   "tests_passed": true,
-  "browser_verified": false,
+  "browser_verified": true,
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326375258",
   "source_folder": "Projects/python-094-dinosaur-pilot",
+  "status": "source_published",
   "live_service_verified": false
 }

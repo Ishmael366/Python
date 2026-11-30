@@ -1,8 +1,11 @@
 {
   "id": "python-035-weather-alert",
   "title": "Rain Watch",
-  "behavior_tests_passed": true,
-  "fixture_integration_passed": true,
   "live_service_verified": false,
-  "source_folder": "Projects/python-035-weather-alert"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46321378264",
+  "tests_passed": true,
+  "description": "Rain Watch turns a location into a short, actionable forecast check. It inspects the next twelve hours of three-hour forecast entries and identifies conditions that indicate precipitation. The normal run reports the result without sending anything. Once the owner supplies their own provider settings, the same result can be delivered as an explicitly requested text message. The application is a one-shot command, so it does not silently install a background schedule.",
+  "source_folder": "Projects/python-035-weather-alert",
+  "status": "source_published"
 }

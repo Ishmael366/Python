@@ -2,8 +2,12 @@
   "id": "python-097-workshop-shop",
   "day": 97,
   "title": "Workshop Supply",
-  "description": "A catalog, cart, account and atomic stock-reservation shop with pay-on-collection checkout.",
+  "description": "Workshop Supply provides a complete small shopping journey: browse the catalogue, choose quantities, sign into an account and reserve an order. Checkout checks the current stock again, saves the selected product names and prices with the order, and reduces inventory in the same transaction. The customer can view their own order details while a configured administrator manages products. This version uses clearly stated payment on collection; it does not collect card data or label a reservation as a processed payment.",
   "tests_passed": true,
   "live_service_verified": false,
-  "source_folder": "Projects/python-097-workshop-shop"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46325357228",
+  "browser_ui_capture_verified": true,
+  "source_folder": "Projects/python-097-workshop-shop",
+  "status": "source_published"
 }

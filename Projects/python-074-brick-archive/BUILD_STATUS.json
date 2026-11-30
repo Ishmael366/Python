@@ -3,11 +3,12 @@
   "day": 74,
   "title": "Brick Archive",
   "description": "A relational LEGO dataset exploration joining sets, themes and colour definitions. It identifies early and large sets, tracks release counts and parts over time, compares theme output and analyses transparent colours. The three course CSV tables are required and joins validate foreign-key cardinality.",
-  "status": "analysis_implemented_awaiting_original_dataset",
   "tests_passed": false,
   "real_data_analysis_verified": false,
   "data_required": true,
   "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326314402",
   "source_folder": "Projects/python-074-brick-archive",
+  "status": "analysis_source_verified_original_dataset_required",
   "live_service_verified": false
 }

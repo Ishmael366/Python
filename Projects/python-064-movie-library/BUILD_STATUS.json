@@ -1,8 +1,12 @@
 {
   "id": "python-064-movie-library",
-  "day": 64,
   "title": "Picture House",
+  "day": 64,
   "tests_passed": true,
   "live_service_verified": false,
-  "source_folder": "Projects/python-064-movie-library"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46325289737",
+  "browser_ui_capture_verified": true,
+  "source_folder": "Projects/python-064-movie-library",
+  "status": "source_published"
 }

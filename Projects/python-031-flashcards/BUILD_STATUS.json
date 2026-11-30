@@ -1,8 +1,7 @@
 {
   "id": "python-031-flashcards",
   "title": "Word Window",
-  "model_tests_passed": true,
-  "gui_visually_tested": false,
   "source_folder": "Projects/python-031-flashcards",
-  "course_complete": false
+  "status": "source_published",
+  "live_service_verified": false
 }

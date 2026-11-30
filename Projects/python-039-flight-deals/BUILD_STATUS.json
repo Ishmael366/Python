@@ -1,8 +1,11 @@
 {
   "id": "python-039-flight-deals",
   "title": "Fare Finder",
-  "behavior_tests_passed": true,
-  "fixture_integration_passed": true,
   "live_service_verified": false,
-  "source_folder": "Projects/python-039-flight-deals"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46321378264",
+  "tests_passed": true,
+  "description": "Fare Finder begins with a list of destinations and their desired prices. It searches the flight service, considers direct options before a connection fallback, and compares the cheapest available result with the stored target. A qualifying result becomes a concise deal record that can be reviewed or passed to the optional notification channel. Search availability and prices come from the real provider response; fixtures test the selection logic without pretending to be live fares.",
+  "source_folder": "Projects/python-039-flight-deals",
+  "status": "source_published"
 }

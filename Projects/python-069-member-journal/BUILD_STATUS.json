@@ -1,8 +1,12 @@
 {
   "id": "python-069-member-journal",
   "title": "Commonplace",
-  "status": "implementation_written_compile_passed",
-  "remote_tests_pending": true,
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46321378264",
+  "tests_passed": true,
+  "description": "Commonplace brings a readable journal and a small member community into one application. Visitors can browse the published stories, members can register and contribute comments, and the configured editor maintains the post collection. The interface separates these roles so signing in does not grant editorial control. Records and relationships survive a restart, while validation, protected forms and account handling support the complete publishing flow. The final source combines the successive forms, blog and authentication stages in one maintained build.",
+  "browser_ui_capture_verified": true,
   "source_folder": "Projects/python-069-member-journal",
+  "status": "source_published",
   "live_service_verified": false
 }

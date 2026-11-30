@@ -1,9 +1,12 @@
 {
   "id": "python-049-gym-planner",
   "title": "Class Planner",
-  "status": "implementation_written_compile_passed",
-  "live_browser_verified": false,
-  "model_tests_passed": true,
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326375258",
+  "tests_passed": true,
+  "description": "Class Planner turns the practice gym\u2019s weekly schedule into a focused reservation routine. It identifies the requested days and time, recognises existing reservations, and can handle an enabled waitlist when a class is full. After an explicitly requested booking run, it checks the reservations page and supports a repeat run without creating duplicates. This targets the course\u2019s browser-local dummy database, so its verification changes no real appointments or shared account records.",
+  "browser_verified": true,
   "source_folder": "Projects/python-049-gym-planner",
+  "status": "source_published",
   "live_service_verified": false
 }

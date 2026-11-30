@@ -1,8 +1,7 @@
 {
   "id": "python-087-breakout",
   "title": "Brick Breaker",
-  "model_tests_passed": true,
-  "gui_visually_tested": false,
   "source_folder": "Projects/python-087-breakout",
-  "course_complete": false
+  "status": "source_published",
+  "live_service_verified": false
 }

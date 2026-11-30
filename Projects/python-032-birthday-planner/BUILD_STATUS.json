@@ -1,8 +1,11 @@
 {
   "id": "python-032-birthday-planner",
-  "day": 32,
   "title": "Birthday Planner",
+  "day": 32,
   "tests_passed": true,
   "live_service_verified": false,
-  "source_folder": "Projects/python-032-birthday-planner"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46324333951",
+  "source_folder": "Projects/python-032-birthday-planner",
+  "status": "source_published"
 }

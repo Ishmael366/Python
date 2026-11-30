@@ -1,8 +1,11 @@
 {
   "id": "python-040-flight-club",
   "title": "Flight Club",
-  "behavior_tests_passed": true,
-  "fixture_integration_passed": true,
   "live_service_verified": false,
-  "source_folder": "Projects/python-040-flight-club"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46321378264",
+  "tests_passed": true,
+  "description": "Flight Club extends destination-based deal searching into a subscriber notification workflow. It combines the flight lookup with a separate subscriber list, validates and deduplicates the addresses, and prepares individual messages for qualifying deals. The default run remains a review of intended delivery. An explicitly enabled SMTP connection can send the messages once the owner configures their own accounts. Subscriber addresses are not embedded in the source.",
+  "source_folder": "Projects/python-040-flight-club",
+  "status": "source_published"
 }

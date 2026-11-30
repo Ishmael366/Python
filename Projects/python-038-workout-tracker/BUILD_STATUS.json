@@ -1,8 +1,11 @@
 {
   "id": "python-038-workout-tracker",
   "title": "Motion Log",
-  "behavior_tests_passed": true,
-  "fixture_integration_passed": true,
   "live_service_verified": false,
-  "source_folder": "Projects/python-038-workout-tracker"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46321378264",
+  "tests_passed": true,
+  "description": "Motion Log reduces the repeated data entry involved in keeping an exercise record. A sentence describing a session is translated by the exercise service into structured activities, durations and estimated calories. Those results can then become dated spreadsheet rows for later review. The application keeps interpretation separate from saving: spreadsheet changes require an explicit write option, and account settings belong to the person running the program.",
+  "source_folder": "Projects/python-038-workout-tracker",
+  "status": "source_published"
 }

@@ -1,8 +1,12 @@
 {
   "id": "python-037-habit-tracker",
-  "day": 37,
   "title": "Pixel Habit",
-  "tests_passed": true,
   "live_service_verified": false,
-  "source_folder": "Projects/python-037-habit-tracker"
+  "day": 37,
+  "tests_passed": true,
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326270819",
+  "description": "Pixel Habit provides the setup and daily-record workflow for a visual habit graph. The owner chooses a graph name and measurement unit, then adds quantities against calendar dates as the habit develops. Existing measurements can be corrected or removed without rebuilding the graph. Preview mode makes the intended operation visible before any account change, while the configured write mode sends the validated operation to the real service.",
+  "source_folder": "Projects/python-037-habit-tracker",
+  "status": "source_published"
 }

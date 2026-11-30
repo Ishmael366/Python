@@ -5,5 +5,8 @@
   "description": "An HTTPS product-price monitor that extracts structured Product offers or visible price markup, compares exact decimal prices with a threshold, and prepares a price-drop email. Optional SMTP delivery is explicit; blocked or ambiguous product pages fail clearly. The program does not bypass bot protection.",
   "tests_passed": true,
   "live_service_verified": false,
-  "source_folder": "Projects/python-047-price-watch"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46324333951",
+  "source_folder": "Projects/python-047-price-watch",
+  "status": "source_published"
 }

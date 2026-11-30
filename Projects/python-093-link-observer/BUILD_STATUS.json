@@ -5,5 +5,8 @@
   "description": "A custom website crawler that builds an auditable CSV of page titles, canonical URLs, and outgoing links. It respects robots.txt, limits traversal to one origin, bounds page count and response size, waits between requests, and avoids authenticated pages.",
   "tests_passed": true,
   "live_service_verified": false,
-  "source_folder": "Projects/python-093-link-observer"
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46324333951",
+  "source_folder": "Projects/python-093-link-observer",
+  "status": "source_published"
 }

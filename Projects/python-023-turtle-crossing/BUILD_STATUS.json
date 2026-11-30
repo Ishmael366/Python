@@ -1,9 +1,8 @@
 {
   "day": 23,
   "title": "Turtle Crossing",
-  "model_tests_passed": true,
-  "gui_visually_tested": false,
   "id": "python-023-turtle-crossing",
   "source_folder": "Projects/python-023-turtle-crossing",
-  "course_complete": false
+  "status": "source_published",
+  "live_service_verified": false
 }

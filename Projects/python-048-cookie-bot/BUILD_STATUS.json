@@ -1,9 +1,12 @@
 {
   "id": "python-048-cookie-bot",
   "title": "Cookie Strategist",
-  "status": "implementation_written_compile_passed",
-  "live_browser_verified": false,
-  "model_tests_passed": true,
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326375258",
+  "tests_passed": true,
+  "description": "Cookie Strategist is a controller for the actual course practice cookie game. It observes the live cookie counter and upgrade controls, clicks for a bounded period and periodically considers the available purchases. The aim is to demonstrate how browser automation can combine repeated input with decisions based on changing page state. The run has explicit timing limits, uses a separate browser session, and leaves payment and donation controls alone.",
+  "browser_verified": true,
   "source_folder": "Projects/python-048-cookie-bot",
+  "status": "source_published",
   "live_service_verified": false
 }

@@ -3,8 +3,8 @@
   "title": "Higher Lower",
   "tests_passed": true,
   "editor_or_external_service_tested": false,
-  "cli_smoke_passed": true,
   "id": "python-014-higher-lower",
   "source_folder": "Projects/python-014-higher-lower",
-  "course_complete": false
+  "status": "source_published",
+  "live_service_verified": false
 }

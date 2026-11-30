@@ -3,10 +3,11 @@
   "day": 80,
   "title": "The Handwashing Record",
   "description": "A historical statistical analysis of the Vienna maternity records transcribed in HistData. It compares clinic mortality, monthly distributions before and after the 1847 handwashing intervention, bootstrap differences and a Welch t-test, with an explicit transition month and observational-data limitations.",
-  "status": "real_data_verification_pending",
-  "tests_passed": false,
-  "real_data_analysis_verified": false,
-  "data_source": "Semmelweis (1861), transcribed by HistData: https://github.com/friendly/HistData \u00b7 package GPL-2 or later; historical source tables public domain",
+  "tests_passed": true,
+  "real_data_analysis_verified": true,
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46326314402",
   "source_folder": "Projects/python-080-handwashing-record",
+  "status": "source_published",
   "live_service_verified": false
 }

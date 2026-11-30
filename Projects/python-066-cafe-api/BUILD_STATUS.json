@@ -1,8 +1,11 @@
 {
   "id": "python-066-cafe-api",
   "title": "Cafe Atlas API",
-  "status": "implementation_written_compile_passed",
-  "remote_tests_pending": true,
+  "fixture_tests_passed": true,
+  "verification_run": "https://github.com/Ishmael366/Python/actions/runs/46321378264",
+  "tests_passed": true,
+  "description": "Cafe Atlas API is a reusable data service for applications that need to discover and maintain cafe records. A client can browse the collection, find a location match or request a random suggestion, then use separately protected operations to create, revise or remove a record. Its route behavior distinguishes a complete replacement from a partial edit. Validation and persistent storage keep malformed requests from silently becoming saved directory entries.",
   "source_folder": "Projects/python-066-cafe-api",
+  "status": "source_published",
   "live_service_verified": false
 }
