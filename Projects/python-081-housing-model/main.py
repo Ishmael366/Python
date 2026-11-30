@@ -40,7 +40,7 @@ def analyze(inputs,out):
  from sklearn.preprocessing import StandardScaler
  from sklearn.linear_model import LinearRegression
  from sklearn.metrics import mean_squared_error,mean_absolute_error,r2_score
- f=read(inputs[0]);target=next((x for x in ['PRICE','MEDV','medv','price'] if x in f),None)
+ f=read(inputs[0]);f=f.loc[:,~f.columns.astype(str).str.match(r'^Unnamed:')];target=next((x for x in ['PRICE','MEDV','medv','price'] if x in f),None)
  if target is None:raise ValueError('Target column must be PRICE or MEDV')
  f=f.apply(pd.to_numeric,errors='coerce').dropna(subset=[target]);f=f.loc[:,f.notna().any()];x=f.drop(columns=[target]);y=f[target]
  if len(f)<30 or x.empty:raise ValueError('Need at least 30 rows and one numeric predictor')

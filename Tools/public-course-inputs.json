@@ -1,0 +1,69 @@
+{
+  "source_repository": "phillipai/100-days-of-code-python",
+  "source_revision": "0ec1f5c2f53d202394bc2d662e4adaffe1cdb566",
+  "projects": {
+    "python-072-major-outlook": [
+      {
+        "url": "https://raw.githubusercontent.com/phillipai/100-days-of-code-python/0ec1f5c2f53d202394bc2d662e4adaffe1cdb566/day71/salaries_by_college_major.csv",
+        "original_filename": "salaries_by_college_major.csv"
+      }
+    ],
+    "python-073-language-trends": [
+      {
+        "url": "https://raw.githubusercontent.com/phillipai/100-days-of-code-python/0ec1f5c2f53d202394bc2d662e4adaffe1cdb566/day72/QueryResults.csv",
+        "original_filename": "QueryResults.csv"
+      }
+    ],
+    "python-074-brick-archive": [
+      {
+        "url": "https://raw.githubusercontent.com/phillipai/100-days-of-code-python/0ec1f5c2f53d202394bc2d662e4adaffe1cdb566/day73/data/sets.csv",
+        "original_filename": "sets.csv"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/phillipai/100-days-of-code-python/0ec1f5c2f53d202394bc2d662e4adaffe1cdb566/day73/data/themes.csv",
+        "original_filename": "themes.csv"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/phillipai/100-days-of-code-python/0ec1f5c2f53d202394bc2d662e4adaffe1cdb566/day73/data/colors.csv",
+        "original_filename": "colors.csv"
+      }
+    ],
+    "python-075-search-and-markets": [
+      {
+        "url": "https://raw.githubusercontent.com/phillipai/100-days-of-code-python/0ec1f5c2f53d202394bc2d662e4adaffe1cdb566/day74/TESLA%20Search%20Trend%20vs%20Price.csv",
+        "original_filename": "TESLA Search Trend vs Price.csv"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/phillipai/100-days-of-code-python/0ec1f5c2f53d202394bc2d662e4adaffe1cdb566/day74/Daily%20Bitcoin%20Price.csv",
+        "original_filename": "Daily Bitcoin Price.csv"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/phillipai/100-days-of-code-python/0ec1f5c2f53d202394bc2d662e4adaffe1cdb566/day74/Bitcoin%20Search%20Trend.csv",
+        "original_filename": "Bitcoin Search Trend.csv"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/phillipai/100-days-of-code-python/0ec1f5c2f53d202394bc2d662e4adaffe1cdb566/day74/UE%20Benefits%20Search%20vs%20UE%20Rate%202004-20.csv",
+        "original_filename": "UE Benefits Search vs UE Rate 2004-20.csv"
+      }
+    ],
+    "python-076-app-market": [
+      {
+        "url": "https://raw.githubusercontent.com/phillipai/100-days-of-code-python/0ec1f5c2f53d202394bc2d662e4adaffe1cdb566/day75/apps.csv",
+        "original_filename": "apps.csv"
+      }
+    ],
+    "python-078-cinema-economics": [
+      {
+        "url": "https://raw.githubusercontent.com/phillipai/100-days-of-code-python/0ec1f5c2f53d202394bc2d662e4adaffe1cdb566/day77/cost_revenue_dirty.csv",
+        "original_filename": "cost_revenue_dirty.csv"
+      }
+    ],
+    "python-081-housing-model": [
+      {
+        "url": "https://raw.githubusercontent.com/phillipai/100-days-of-code-python/0ec1f5c2f53d202394bc2d662e4adaffe1cdb566/day80/boston.csv",
+        "original_filename": "boston.csv"
+      }
+    ]
+  },
+  "raw_data_redistributed": false
+}
