@@ -1,0 +1,114 @@
+{
+  "input_rows": 10841,
+  "distinct_valid_apps": 9660,
+  "missing_ratings": 1463,
+  "unknown_size_rows": 0,
+  "highest_reviewed_apps": [
+    {
+      "App": "Facebook",
+      "Reviews": 78158306
+    },
+    {
+      "App": "WhatsApp Messenger",
+      "Reviews": 69119316
+    },
+    {
+      "App": "Instagram",
+      "Reviews": 66577446
+    },
+    {
+      "App": "Messenger \u2013 Text and Video Chat for Free",
+      "Reviews": 56646578
+    },
+    {
+      "App": "Clash of Clans",
+      "Reviews": 44893888
+    },
+    {
+      "App": "Clean Master- Space Cleaner & Antivirus",
+      "Reviews": 42916526
+    },
+    {
+      "App": "Subway Surfers",
+      "Reviews": 27725352
+    },
+    {
+      "App": "YouTube",
+      "Reviews": 25655305
+    },
+    {
+      "App": "Security Master - Antivirus, VPN, AppLock, Booster",
+      "Reviews": 24900999
+    },
+    {
+      "App": "Clash Royale",
+      "Reviews": 23136735
+    }
+  ],
+  "genre_counts": {
+    "Tools": 829,
+    "Education": 678,
+    "Entertainment": 592,
+    "Business": 420,
+    "Medical": 395,
+    "Personalization": 376,
+    "Productivity": 374,
+    "Lifestyle": 371,
+    "Finance": 345,
+    "Sports": 335,
+    "Communication": 316,
+    "Action": 311,
+    "Health & Fitness": 290,
+    "Photography": 281,
+    "News & Magazines": 254,
+    "Social": 239,
+    "Casual": 225,
+    "Books & Reference": 225,
+    "Travel & Local": 219,
+    "Simulation": 206,
+    "Shopping": 202,
+    "Arcade": 199,
+    "Dating": 170,
+    "Video Players & Editors": 165,
+    "Puzzle": 142,
+    "Maps & Navigation": 131,
+    "Role Playing": 115,
+    "Food & Drink": 112,
+    "Racing": 108,
+    "Educational": 102,
+    "Strategy": 99,
+    "Action & Adventure": 98,
+    "Auto & Vehicles": 85,
+    "Libraries & Demo": 84,
+    "Adventure": 80,
+    "Weather": 79,
+    "House & Home": 73,
+    "Pretend Play": 69,
+    "Art & Design": 65,
+    "Events": 64,
+    "Brain Games": 63,
+    "Parenting": 60,
+    "Board": 60,
+    "Comics": 56,
+    "Beauty": 53,
+    "Card": 49,
+    "Casino": 39,
+    "Trivia": 39,
+    "Creativity": 33,
+    "Music & Video": 31,
+    "Word": 23,
+    "Music": 22,
+    "Music & Audio": 1
+  },
+  "input_sha256": {
+    "apps.csv": "a2463c2db1bf43fefa77c31ce8d4901978ce7c400aade62ac42dc7ace8a7d66e"
+  },
+  "public_input_urls": [
+    "https://raw.githubusercontent.com/phillipai/100-days-of-code-python/0ec1f5c2f53d202394bc2d662e4adaffe1cdb566/day75/apps.csv"
+  ],
+  "snapshot_revision": "0ec1f5c2f53d202394bc2d662e4adaffe1cdb566",
+  "raw_data_redistributed": false,
+  "data_source": "Public historical dataset mirror: https://github.com/phillipai/100-days-of-code-python at 0ec1f5c2f53d202394bc2d662e4adaffe1cdb566. Original sources include PayScale/WSJ, Stack Exchange, Rebrickable, Google Trends, public app listings, film revenue records and historical housing data as applicable.",
+  "generated_utc": "2026-11-30T00:46:09.464154+00:00",
+  "limitations": "Historical observational dataset, matching the course input schema. Source URLs and input SHA-256 values are recorded for reproducibility. Raw input files are not redistributed; generated findings and charts come from the implemented analysis. No causal or current-market claim is made."
+}

@@ -1,0 +1,39 @@
+{
+  "rows": 506,
+  "features": [
+    "CRIM",
+    "ZN",
+    "INDUS",
+    "CHAS",
+    "NOX",
+    "RM",
+    "AGE",
+    "DIS",
+    "RAD",
+    "TAX",
+    "PTRATIO",
+    "B",
+    "LSTAT"
+  ],
+  "target_column": "PRICE",
+  "train_rows": 404,
+  "test_rows": 102,
+  "cross_validation_rmse_mean": 4.866279636267081,
+  "test_rmse": 4.928602182665337,
+  "baseline_rmse": 8.662876564628665,
+  "test_mae": 3.1890919658878496,
+  "test_r2": 0.668759493535632,
+  "units": "Original dataset target units; not current market prices",
+  "preprocessing": "Imputer/scaler fitted only within training folds; held-out data excluded from fitting",
+  "input_sha256": {
+    "boston.csv": "15f83ab962b97518af2946ab47783db931e204b4b9df20d7aa3f0929e6289c8c"
+  },
+  "public_input_urls": [
+    "https://raw.githubusercontent.com/phillipai/100-days-of-code-python/0ec1f5c2f53d202394bc2d662e4adaffe1cdb566/day80/boston.csv"
+  ],
+  "snapshot_revision": "0ec1f5c2f53d202394bc2d662e4adaffe1cdb566",
+  "raw_data_redistributed": false,
+  "data_source": "Public historical dataset mirror: https://github.com/phillipai/100-days-of-code-python at 0ec1f5c2f53d202394bc2d662e4adaffe1cdb566. Original sources include PayScale/WSJ, Stack Exchange, Rebrickable, Google Trends, public app listings, film revenue records and historical housing data as applicable.",
+  "generated_utc": "2026-11-30T00:46:10.801803+00:00",
+  "limitations": "Historical observational dataset, matching the course input schema. Source URLs and input SHA-256 values are recorded for reproducibility. Raw input files are not redistributed; generated findings and charts come from the implemented analysis. No causal or current-market claim is made."
+}
