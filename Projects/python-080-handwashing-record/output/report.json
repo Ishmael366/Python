@@ -1,0 +1,20 @@
+{
+  "monthly_input_rows": 99,
+  "valid_monthly_rows": 98,
+  "before_months": 75,
+  "after_months": 22,
+  "transition_month_excluded": "May 1847",
+  "before_weighted_rate": 0.10499559060019713,
+  "after_weighted_rate": 0.021531463229719484,
+  "mean_monthly_difference_after_minus_before": -0.08372462088539671,
+  "bootstrap_95_percent_interval": [
+    -0.10085656970681478,
+    -0.0660774922163216
+  ],
+  "welch_t_statistic": 9.477094986857967,
+  "welch_p_value": 3.1547170835798108e-15,
+  "method_limits": "Monthly observations may be serially dependent. Bootstrap and Welch calculations are teaching comparisons, not randomized causal estimates. Transcription discrepancies and transferred patients affect historical counts.",
+  "data_source": "Semmelweis (1861), transcribed by HistData: https://github.com/friendly/HistData \u00b7 package GPL-2 or later; historical source tables public domain",
+  "generated_utc": "2026-11-30T00:01:08.264371+00:00",
+  "limitations": "Historical observational analysis. May 1847 is excluded as a transition month. Changes in staffing and recordkeeping, transferred patients and serial dependence prevent a simple causal interpretation of the t-test."
+}

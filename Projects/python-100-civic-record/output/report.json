@@ -1,0 +1,23 @@
+{
+  "input_rows": 10430,
+  "distinct_incidents": 10430,
+  "invalid_date_rows": 0,
+  "first_record": "2015-01-02",
+  "last_record": "2024-12-31",
+  "missing_values": {
+    "date": 0,
+    "age": 372,
+    "race": 1188,
+    "state": 0,
+    "body_camera": 0
+  },
+  "body_camera_values": {
+    "False": 8631,
+    "True": 1799
+  },
+  "latest_year_partial": false,
+  "scope": "The Washington Post records fatal shootings by on-duty US police officers; this is not all deaths involving police. Raw demographic counts do not measure population-adjusted risk or establish causes.",
+  "data_source": "The Washington Post Fatal Force database v2 \u00b7 https://github.com/washingtonpost/data-police-shootings \u00b7 CC BY-NC-SA 4.0",
+  "generated_utc": "2026-11-30T00:01:12.858260+00:00",
+  "limitations": "Educational, noncommercial derived report under CC BY-NC-SA 4.0. Attribution retained. Original individual names and row-level records are not republished. Data coverage and missingness limit interpretation."
+}

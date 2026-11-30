@@ -1,0 +1,20 @@
+{
+  "award_recipient_records": 1036,
+  "distinct_laureate_ids": 1028,
+  "first_year": 1901,
+  "last_year": 2026,
+  "records_without_individual_birth_age": 31,
+  "category_counts": {
+    "Physiology or Medicine": 235,
+    "Physics": 231,
+    "Chemistry": 202,
+    "Peace": 144,
+    "Literature": 123,
+    "Economic Sciences": 101
+  },
+  "age_definition": "award year minus birth year, not exact birthday-adjusted age",
+  "counting": "One row per laureate, award year and category. Shared prizes have multiple recipients; repeat winners contribute repeated award records.",
+  "data_source": "https://api.nobelprize.org/2.1/laureates \u00b7 Nobel Prize open data, CC0",
+  "generated_utc": "2026-11-30T00:01:05.960414+00:00",
+  "limitations": "Official API snapshot. Historical countries and missing affiliations are retained rather than guessed. Award-recipient counts differ from unique people and unique prizes."
+}
