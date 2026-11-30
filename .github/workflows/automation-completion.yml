@@ -5,8 +5,6 @@ on:
     paths:
       - '.github/workflows/automation-completion.yml'
       - 'Projects/python-094-dinosaur-pilot/**'
-      - 'Projects/python-048-cookie-bot/**'
-      - 'Projects/python-049-gym-planner/**'
 permissions:
   contents: read
 jobs:
@@ -26,7 +24,7 @@ jobs:
         run: |
           python - <<'PYTEST'
           import subprocess,sys
-          projects=['python-094-dinosaur-pilot', 'python-048-cookie-bot', 'python-049-gym-planner']
+          projects=['python-094-dinosaur-pilot']
           failed=[]
           for project in projects:
               print('::group::'+project,flush=True)

@@ -8,7 +8,11 @@ def play(driver,seconds=60):
  from selenium.webdriver.common.keys import Keys
  from selenium.webdriver.support.ui import WebDriverWait
  from selenium.webdriver.support import expected_conditions as EC
- driver.get('chrome://dino/');body=driver.find_element(By.TAG_NAME,'body');body.send_keys(Keys.SPACE);canvas=WebDriverWait(driver,15).until(EC.presence_of_element_located((By.CSS_SELECTOR,'canvas.runner-canvas')));deadline=time.monotonic()+seconds;jumps=0;last_jump=0;frames=0
+ from selenium.common.exceptions import WebDriverException
+ try:driver.get('chrome://dino/')
+ except WebDriverException as error:
+  if 'ERR_INTERNET_DISCONNECTED' not in str(error):raise
+ body=driver.find_element(By.TAG_NAME,'body');body.send_keys(Keys.SPACE);canvas=WebDriverWait(driver,15).until(EC.presence_of_element_located((By.CSS_SELECTOR,'canvas.runner-canvas')));deadline=time.monotonic()+seconds;jumps=0;last_jump=0;frames=0
  while time.monotonic()<deadline:
   image=Image.open(io.BytesIO(canvas.screenshot_as_png));frames+=1;now=time.monotonic()
   if obstacle(image) and now-last_jump>.6:body.send_keys(Keys.ARROW_UP);last_jump=now;jumps+=1
