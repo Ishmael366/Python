@@ -1,0 +1,44 @@
+{
+  "python-056-studio-card": {
+    "image": "Previews/python-056-studio-card.png",
+    "caption": "Actual application interface using its default local configuration.",
+    "temporary_records": false,
+    "private_service_credentials_used": false
+  },
+  "python-060-contact-desk": {
+    "image": "Previews/python-060-contact-desk.png",
+    "caption": "Actual application interface using its default local configuration.",
+    "temporary_records": false,
+    "private_service_credentials_used": false
+  },
+  "python-062-cafe-directory": {
+    "image": "Previews/python-062-cafe-directory.png",
+    "caption": "Actual application interface with temporary preview records.",
+    "temporary_records": true,
+    "private_service_credentials_used": false
+  },
+  "python-064-movie-library": {
+    "image": "Previews/python-064-movie-library.png",
+    "caption": "Actual application interface with temporary preview records.",
+    "temporary_records": true,
+    "private_service_credentials_used": false
+  },
+  "python-069-member-journal": {
+    "image": "Previews/python-069-member-journal.png",
+    "caption": "Actual application interface with temporary preview records.",
+    "temporary_records": true,
+    "private_service_credentials_used": false
+  },
+  "python-096-forecast-window": {
+    "image": "Previews/python-096-forecast-window.png",
+    "caption": "Actual application interface using its default local configuration.",
+    "temporary_records": false,
+    "private_service_credentials_used": false
+  },
+  "python-097-workshop-shop": {
+    "image": "Previews/python-097-workshop-shop.png",
+    "caption": "Actual application interface using its default local configuration.",
+    "temporary_records": false,
+    "private_service_credentials_used": false
+  }
+}
